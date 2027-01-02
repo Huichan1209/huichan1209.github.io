@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>밤의 정원 | 칵테일 그릴 바</title>
+<meta name="description" content="해가 지면 문을 여는 칵테일 그릴 바, 밤의 정원. 시그니처 칵테일과 숯불 요리, 좌석 예약.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:site_name" content="밤의 정원"><meta property="og:title" content="밤의 정원 | 칵테일 그릴 바"><meta property="og:description" content="해가 지면 문을 여는 칵테일 그릴 바. 시그니처 칵테일과 숯불 요리, 좌석 예약."><meta property="og:image" content="https://huichan1209.github.io/bar/media/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#07130f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230a1a14'/%3E%3Cpath d='M16 6c5 6 6 9 6 12a6 6 0 0 1-12 0c0-3 1-6 6-12z' fill='%23e8a758'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="./media/hero.webp" media="(min-width:760px) and (min-aspect-ratio:1)" fetchpriority="high">
+<link rel="preload" as="image" href="./media/hero-p.webp" media="(max-width:759px),(max-aspect-ratio:1)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Diphylleia&family=Viaoda+Libre&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script src="./iris.js"></script>
+<link rel="stylesheet" href="./style.css?7">
+<script>{const c=document.documentElement.classList;c.add('js',matchMedia('(prefers-reduced-motion:reduce)').matches?'still':'film')}</script>
+<script type="importmap">{"imports":{"gsap":"../vendor/gsap/index.js","gsap/":"../vendor/gsap/","lenis":"../vendor/lenis/lenis.min.mjs"}}</script>
+<meta property="og:url" content="https://huichan1209.github.io/bar/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="home">
+<a class="skip" href="#menu">메뉴로 바로 가기</a>
+<noscript><style>.book-form,.calm{display:none}</style></noscript>
+
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#top" aria-label="밤의 정원, 처음으로"><b>밤의 정원</b><i lang="en">Night Garden</i></a>
+  <nav aria-label="주요 메뉴">
+    <a href="#drinks">칵테일</a><a href="#grill">그릴</a><a href="#room">공간</a><a href="./menu/">메뉴</a>
+  </nav>
+  <a class="nav-book" href="#book">예약</a>
+  <button class="calm" id="calm" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M5 3v10M11 3v10"/><path class="pl2" d="M5 3l8 5-8 5z"/></svg><span>움직임 멈추기</span></button>
+</header>
+
+<main>
+<section class="stage" id="top" aria-label="밤의 정원, 시그니처 칵테일과 숯불, 공간">
+  <div class="pin">
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <div class="panel hero on" data-scene="0">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/hero-p.webp"><img class="shot" src="./media/hero.webp" alt="밤의 정원 속 검은 돌 위에 놓인 크리스털 잔, 붉은 칵테일과 큰 얼음, 오렌지 껍질"></picture>
+      <h1 class="giant" aria-label="밤의 정원"><span>밤의</span><span>정원</span></h1>
+      <p class="hero-line">해 지면 문을 여는 칵테일 그릴 바</p>
+      <a class="cta solid" href="#book"><span>자리 예약</span></a>
+    </div>
+
+    <article class="panel drink d-ruby" data-scene="1" id="drinks">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/macro-p.webp"><img class="shot" src="./media/macro.webp" loading="lazy" alt="붉은 잎 사이, 크리스털 잔에 담긴 붉은 칵테일과 큰 얼음"></picture>
+      <h2 class="giant"><span>붉은</span><span>정원</span></h2>
+      <p class="taste">진과 쌉쌀한 붉은 술을 천천히 저어<br>큰 얼음 하나 위에 따릅니다</p>
+      <p class="price">19,000원</p>
+      <a class="more" data-iris=".78 .5" href="./drinks/red-garden/"><i lang="en">Red Garden</i><span>자세히 보기</span></a>
+    </article>
+
+    <article class="panel drink d-amber" data-scene="2">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/amber-p.webp"><img class="shot" src="./media/amber.webp" loading="lazy" alt="벌집 옆에 놓인 긴 잔, 얼음 세 개를 쌓은 벌꿀색 하이볼"></picture>
+      <h2 class="giant"><span>벌꿀</span><span>하이볼</span></h2>
+      <p class="taste">밤꿀을 녹인 위스키에<br>탄산을 천천히 붓습니다</p>
+      <p class="price">17,000원</p>
+      <a class="more" data-iris=".29 .5" href="./drinks/honey-highball/"><i lang="en">Honey Highball</i><span>자세히 보기</span></a>
+    </article>
+
+    <article class="panel drink d-rose" data-scene="3">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/rose-p.webp"><img class="shot" src="./media/rose.webp" loading="lazy" alt="붉은 장미 사이에 놓인 넓은 잔, 소금을 두른 장미색 마가리타"></picture>
+      <h2 class="giant"><span>장미</span><span>마가리타</span></h2>
+      <p class="taste">테킬라와 라임에 장미 시럽,<br>잔 입구에는 소금을 두릅니다</p>
+      <p class="price">20,000원</p>
+      <a class="more" data-iris=".7 .4" href="./drinks/rose-margarita/"><i lang="en">Rose Margarita</i><span>자세히 보기</span></a>
+    </article>
+
+    <article class="panel drink d-herb" data-scene="4">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/herb-p.webp"><img class="shot" src="./media/herb.webp" loading="lazy" alt="고사리 잎 앞의 마티니 잔, 로즈메리를 걸친 연둣빛 술"></picture>
+      <h2 class="giant"><span>숲속</span><span>마티니</span></h2>
+      <p class="taste">허브를 담가 둔 진을 차게 저어<br>로즈메리 한 줄기를 걸칩니다</p>
+      <p class="price">21,000원</p>
+      <a class="more" data-iris=".3 .4" href="./drinks/forest-martini/"><i lang="en">Forest Martini</i><span>자세히 보기</span></a>
+    </article>
+
+    <article class="panel d-fire" data-scene="5" id="grill">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/embers-p.webp"><img class="shot" src="./media/embers.webp" loading="lazy" alt="석쇠 아래에서 하얀 재를 두르고 달아오른 숯"></picture>
+      <h2>숯이 하얗게<br>달아오르면</h2>
+      <p class="latin" lang="en">Charcoal</p>
+    </article>
+
+    <article class="panel d-steak" data-scene="6">
+      <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="./media/steak-p.webp"><img class="shot" src="./media/steak.webp" loading="lazy" alt="연기가 오르는 무쇠 위에서 겉이 바싹 익은 채끝"></picture>
+      <h2>한우 채끝을<br>올립니다</h2>
+      <p class="taste">겉을 바싹 굽고,<br>구운 시간만큼 쉬게 합니다</p>
+      <p class="price">200g 68,000원</p>
+      <a class="more" href="./grill/striploin/"><i lang="en">Striploin</i><span>채끝 굽는 법 보기</span></a>
+    </article>
+
+    <article class="panel d-room" data-scene="7" id="room">
+      <img class="shot" src="./media/room.webp" loading="lazy" alt="식물이 드리운 바. 불 켜진 아치 선반에 술병이 늘어서 있고 테이블마다 촛불이 놓여 있다">
+      <h2><span>불빛은 낮게 </span><span>자리는 서른</span></h2>
+      <p class="taste">바 여덟 자리에서는 술 만드는 손이 가장 잘 보입니다. <br>음악은 옆 사람 목소리보다 작게 틉니다.</p>
+    </article>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menuH">
+  <div class="menu-pics" id="menuPics" aria-hidden="true"><div class="mp on"><img src="./media/menu.webp" loading="lazy" alt=""></div><div class="mp"><img src="./media/seared.webp" loading="lazy" alt=""></div><div class="mp"><video class="film" data-one data-src="wine" poster="./media/wine.webp" muted loop playsinline preload="none" tabindex="-1"></video></div></div>
+  <div class="menu-list" id="menuGrid"><h2 id="menuH">메뉴</h2>
+<!-- menu -->
+  <section>
+    <div class="ph"><img src="./media/menu.webp" loading="lazy" alt="이끼와 장미 사이에 모아 놓은 대표 칵테일 네 잔"></div>
+    <h3><i lang="en">Cocktails</i>칵테일</h3>
+    <ul>
+      <li><a href="./drinks/red-garden/"><b>붉은 정원</b><i>19,000</i><small>진, 붉은 비터, 스위트 베르무트</small></a></li>
+      <li><a href="./drinks/honey-highball/"><b>벌꿀 하이볼</b><i>17,000</i><small>위스키, 밤꿀, 탄산</small></a></li>
+      <li><a href="./drinks/rose-margarita/"><b>장미 마가리타</b><i>20,000</i><small>테킬라, 라임, 장미 시럽</small></a></li>
+      <li><a href="./drinks/forest-martini/"><b>숲속 마티니</b><i>21,000</i><small>허브 진, 드라이 베르무트, 로즈메리</small></a></li>
+      <li><b>시트러스 스프리츠</b><i>13,000</i><small>자몽, 블러드 오렌지, 무알코올</small></li>
+    </ul>
+    <p class="menu-note">알코올 없는 칵테일도 같은 잔에 만들어 드립니다.</p>
+  </section>
+  <section>
+    <div class="ph"><img src="./media/seared.webp" loading="lazy" alt="달아오른 숯 위, 석쇠 자국이 또렷한 채끝"></div>
+    <h3><i lang="en">Charcoal</i>숯불</h3>
+    <ul>
+      <li><a href="./grill/striploin/"><b>한우 채끝 200g</b><i>68,000</i><small>구운 소금, 그날의 채소</small></a></li>
+      <li><b>토마호크 900g</b><i>148,000</i><small>셋이 나누기 좋은 양</small></li>
+      <li><b>이베리코 목살</b><i>39,000</i><small>구운 대파와 머스터드</small></li>
+      <li><b>숯불 새우</b><i>32,000</i><small>마늘 버터와 레몬</small></li>
+      <li><b>구운 감자와 로즈메리</b><i>14,000</i><small>숯 가장자리에서 한 시간</small></li>
+      <li><b>훈연 버터와 사워도우</b><i>9,000</i><small>하루 열두 접시</small></li>
+    </ul>
+  </section>
+  <section>
+    <div class="ph"><video class="film" data-one data-src="wine" poster="./media/wine.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div>
+    <h3><i lang="en">Whisky &amp; Wine</i>위스키와 와인</h3>
+    <ul>
+      <li><b>싱글 몰트 한 잔</b><i>18,000부터</i><small>열여섯 가지, 30ml</small></li>
+      <li><b>코냑 한 잔</b><i>24,000</i><small>식사 뒤에 어울립니다</small></li>
+      <li><b>하우스 와인 한 잔</b><i>14,000</i><small>레드, 화이트</small></li>
+      <li><b>와인 한 병</b><i>62,000부터</i><small>서른 가지 목록에서</small></li>
+      <li><b>치즈 세 가지</b><i>26,000</i><small>꿀과 무화과</small></li>
+      <li><b>초콜릿 타르트</b><i>12,000</i><small>굵은 소금 약간</small></li>
+    </ul>
+    <p class="menu-note">가격은 원, 부가세 포함입니다. 알레르기가 있으면 주문할 때 말씀해 주세요.</p>
+  </section>
+<!-- /menu -->
+  <a class="menu-all" href="./menu/"><i lang="en">The whole menu</i><span>못 드시는 재료를 빼고 전체 메뉴 보기</span></a></div>
+</section>
+
+<section class="book" id="book">
+  <div class="book-bg"><video class="film" data-one data-src="candle" poster="./media/candle.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="book-head">
+    <h2>촛불이 켜진 자리가<br>비어 있는 자리입니다</h2>
+    <noscript><p>자리는 02-000-0000으로 전화해 예약해 주세요. 오후 3시부터 받습니다.</p></noscript>
+  </div>
+  <form class="book-form" id="bookForm" novalidate>
+    <fieldset class="f-day"><legend>날짜</legend><div class="days" id="days"></div></fieldset>
+    <div class="f-row">
+      <fieldset class="f-num"><legend>인원</legend>
+        <div class="step"><button type="button" id="less" aria-label="한 명 줄이기">&minus;</button><output id="num" aria-live="polite">두 명</output><button type="button" id="more" aria-label="한 명 늘리기">+</button></div>
+      </fieldset>
+      <fieldset class="f-time"><legend>시간</legend><div class="times" id="times"></div></fieldset>
+    </div>
+    <div class="floor" id="floor" role="group" aria-label="좌석 고르기"></div>
+    <p class="floor-msg" id="floorMsg" role="status"></p>
+    <a class="see" href="./reserve/"><i lang="en">See the room</i><span>가게를 내려다보며 고르기</span></a>
+    <div class="ask" id="ask">
+      <p class="picked" id="picked">마음에 드는 촛불을 골라 주세요</p>
+      <div class="fields">
+        <label><input id="fName" autocomplete="name" maxlength="20" placeholder="이름" aria-label="이름"><span>님 이름으로</span></label>
+        <label><input id="fTel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" maxlength="13" aria-label="연락처"><span>여기로 알려 드립니다</span></label>
+        <button class="cta solid" type="submit"><span>예약하기</span></button>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+    </div>
+    <div class="done" id="done" tabindex="-1" hidden>
+      <p class="done-t" id="doneT"></p>
+      <p>데모 페이지라 실제로 예약되거나 전송된 내용은 없습니다.</p>
+      <button type="button" class="plain" id="again">다른 자리 보기</button>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer class="foot">
+  <img class="foot-bg" src="./media/garden.webp" loading="lazy" alt="" aria-hidden="true">
+  <p class="foot-brand" aria-hidden="true"><span>밤의</span><span>정원</span></p>
+  <p class="foot-latin" lang="en">Night Garden</p>
+  <dl>
+    <div><dt>여는 시간</dt><dd>화요일부터 일요일<br>저녁 6시 – 새벽 1시</dd></div>
+    <div><dt>주방 마감</dt><dd>밤 11시 30분<br>월요일은 쉽니다</dd></div>
+    <div><dt>오시는 길</dt><dd>서울시 밤정원길 12, 지하 1층<br>건물 뒤편 초록 문</dd></div>
+    <div><dt>전화</dt><dd><a href="tel:02-000-0000">02-000-0000</a><br>오후 3시부터 받습니다</dd></div>
+  </dl>
+  <p class="legal">지나친 음주는 건강에 해롭습니다. 만 19세 미만에게는 주류를 팔지 않습니다.<br>가상의 브랜드로 제작한 콘셉트 데모입니다. <a href="./grill/striploin/#credits">사진 출처</a> <a href="../homepage/restaurant/">이 화면을 만든 이야기</a> <a href="../">포트폴리오로 돌아가기</a></p>
+</footer>
+
+<div class="grain" aria-hidden="true"></div>
+<script type="module" src="./main.js?7"></script>
+</body>
+</html>

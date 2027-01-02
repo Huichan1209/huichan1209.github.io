@@ -1,0 +1,1 @@
+import{Fn as p,float as c,uv as f,Loop as v,int as e,vec4 as b}from"three/tsl";const x=p(([i,r,n=e(16)])=>{const a=s=>i.sample(s),l=f(),o=b(0).toVar(),t=c(n),u=t.sub(1).mul(.5),d=t.sub(1).max(1);return v({start:e(0),end:n,type:"int",condition:"<"},({i:s})=>{const m=r.mul(c(s).sub(u).div(d));o.addAssign(a(l.add(m)))}),o.divAssign(t),o});export{x as motionBlur};

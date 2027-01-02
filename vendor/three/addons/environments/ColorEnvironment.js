@@ -1,0 +1,1 @@
+import{BackSide as r,Mesh as i,MeshBasicMaterial as t,SphereGeometry as n,Scene as a}from"three";class c extends a{constructor(e=16777215){super(),this.name="ColorEnvironment";const s=new n(1,16,16),o=new t({color:e,side:r});this.add(new i(s,o))}dispose(){super.dispose(),this.children[0].geometry.dispose(),this.children[0].material.dispose()}}export{c as ColorEnvironment};

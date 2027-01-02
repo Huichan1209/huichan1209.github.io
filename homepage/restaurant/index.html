@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>식당·바 홈페이지 제작, 자리를 고르는 예약 화면 예시</title>
+<meta name="description" content="날짜와 인원을 넣으면 앉을 수 있는 자리에만 촛불이 켜지는 바 데모입니다. 메뉴판과 예약을 지도 앱과 나눠 쓰는 방법도 다룹니다.">
+<meta name="theme-color" content="#0a1f17">
+<meta property="og:image" content="https://huichan1209.github.io/homepage/restaurant/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a1f17'/%3E%3Crect x='11' y='8' width='10' height='16' rx='2' fill='%23e8a758'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="media/hero.webp" media="(min-aspect-ratio:1001/1000)" fetchpriority="high">
+<link rel="preload" as="image" href="media/hero-m.webp" media="(max-aspect-ratio:1/1)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="media/display.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="media/text.woff2" crossorigin>
+<link rel="stylesheet" href="../case.css">
+<link rel="stylesheet" href="page.css">
+<script>/* with reduced motion the page keeps the still layout it has without scripts */if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('js')</script>
+<link rel="canonical" href="https://huichan1209.github.io/homepage/restaurant/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="식당·바 홈페이지 제작, 자리를 고르는 예약 화면 예시">
+<meta property="og:description" content="날짜와 인원을 넣으면 앉을 수 있는 자리에만 촛불이 켜지는 바 데모입니다. 메뉴판과 예약을 지도 앱과 나눠 쓰는 방법도 다룹니다.">
+<meta property="og:url" content="https://huichan1209.github.io/homepage/restaurant/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"업종별 홈페이지 예시","item":"https://huichan1209.github.io/homepage/"},{"@type":"ListItem","position":2,"name":"식당·바","item":"https://huichan1209.github.io/homepage/restaurant/"}]}</script>
+</head>
+<body class="restaurant" data-crumb="식당·바">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hd">
+  <a class="home" href="../../">웹마카세</a>
+  <nav aria-label="현재 위치"><a href="../">업종별 홈페이지 예시</a><i aria-hidden="true">›</i><span aria-current="page">식당·바</span></nav>
+  <a class="to-ask" href="../../#ask">문의하기</a>
+</header>
+<main id="main">
+<section class="hero" data-p>
+  <div class="pin">
+    <div class="win" data-film="media/hero.mp4" data-film-m="media/hero-m.mp4">
+      <picture><source media="(max-aspect-ratio:1/1)" srcset="media/hero-m.webp"><img src="media/hero.webp" alt="어두운 정원 앞에 놓인 크리스털 잔, 붉은 칵테일과 오렌지 껍질" width="1600" height="900" fetchpriority="high"></picture>
+      <img class="screen" src="media/garden-bar-first-screen.webp" alt="밤의 정원이라는 큰 글자 사이에 붉은 칵테일이 놓인 바 데모의 첫 화면" width="1440" height="900" loading="lazy">
+    </div>
+    <div class="copy">
+      <h1><span class="a">식당 홈페이지 제작,</span> <span class="b"><i>앉고 <br>싶은</i> <i>자리를 <br>고르게</i></span></h1>
+      <div class="low">
+        <p class="ans">주소와 영업시간은 지도 앱에도 있습니다. 홈페이지에서는 몇 명이 몇 시에 와서 어디에 앉을지까지 정할 수 있어야 합니다.</p>
+        <a class="btn" href="../../bar/">데모 열어 보기</a>
+        <p class="note">칵테일 바 밤의 정원은 실제로 있는 가게가 아닙니다. 혼자 기획하고 만든 콘셉트 작업이며 의뢰받아 납품한 것이 아닙니다.</p>
+      </div>
+    </div>
+    <div class="enter"><p>정원 문을 열고 들어가면 메뉴와 불판, 촛불이 켜진 예약석이 차례로 이어집니다.</p><a class="btn" href="../../bar/">밤의 정원으로 들어가기</a></div>
+  </div>
+</section>
+
+<section class="sec maps">
+  <h2>지도 앱에 다 있는데<br>왜 또 만들까요</h2>
+  <p class="lead">지도 앱은 갈 곳을 이미 정한 손님에게 편합니다. 홈페이지는 아직 고르는 중인 손님에게 이 가게에서 보낼 시간을 미리 보여 줍니다.</p>
+  <div class="two"><div><h3>지도 앱에 맡길 것</h3><ul><li>길 찾기와 주차장</li><li>손님이 남긴 후기</li><li>오늘 문을 열었는지</li></ul></div>
+  <div class="own"><h3>홈페이지가 할 것</h3><ul><li>문을 열었을 때의 분위기</li><li>앉을 자리와 시각</li><li>한 잔에 들어가는 재료</li></ul></div></div>
+</section>
+
+<section class="seq seats" data-p style="--n:5">
+  <div class="pin2">
+    <h2 class="sr">인원을 바꾸면 켜지는 촛불이 달라집니다</h2>
+    <div class="fr" style="--a:-1;--b:.24"><picture><source media="(max-width:899px)" srcset="media/seats-one-m.webp"><img src="media/seats-one.webp" alt="한 명을 고르자 열한 개의 초 가운데 다섯 개에 불이 켜진 예약 화면" width="2400" height="810" loading="lazy"></picture><div class="say"><h3>혼자면 다섯 자리</h3><p>1월 6일 저녁 7시 30분입니다. 혼자 온 손님에게는 둘이 앉는 자리까지만 촛불이 켜집니다. 넓은 자리는 뒤에 올 일행을 위해 남겨 둡니다.</p></div></div>
+    <div class="fr" style="--a:.28;--b:.49"><picture><source media="(max-width:899px)" srcset="media/seats-two-m.webp"><img src="media/seats-two.webp" alt="두 명을 고르자 가운데 테이블 하나가 더해져 여섯 개의 초가 켜진 화면" width="2400" height="810" loading="lazy"></picture><div class="say"><h3>둘이면 여섯 자리</h3><p>네 명까지 앉는 가운데 테이블이 하나 더 열립니다. 여섯 명이 쓰는 안쪽 방은 꺼진 채로 둡니다.</p></div></div>
+    <div class="fr" style="--a:.53;--b:.74"><picture><source media="(max-width:899px)" srcset="media/seats-four-m.webp"><img src="media/seats-four.webp" alt="네 명을 고르자 가운데 테이블의 초 하나만 켜진 화면" width="2400" height="810" loading="lazy"></picture><div class="say"><h3>넷이면 한 자리</h3><p>작은 자리는 모두 꺼지고 남은 한 자리가 바로 눈에 들어옵니다. 앉을 수 없는 자리를 눌러 보고 돌아올 일이 없습니다.</p></div></div>
+    <div class="fr" style="--a:.78;--b:2"><picture><source media="(max-width:899px)" srcset="media/seats-six-m.webp"><img src="media/seats-six.webp" alt="여섯 명을 고르자 초가 모두 꺼지고 18시에는 자리가 있다고 알려 주는 화면" width="2400" height="810" loading="lazy"></picture><div class="say"><h3>여섯이면 다른 시각</h3><p>이 시간은 모두 찼습니다. 그럴 때는 '18:00에는 자리가 있습니다'라고 바로 알려 주어 손님이 시각을 하나씩 눌러 보지 않아도 됩니다.</p></div></div>
+  </div>
+</section>
+
+<section class="book">
+  <figure><img src="media/dates-monday-closed.webp" alt="날짜 줄에서 4일 월요일이 흐려지고 휴무라고 적힌 예약 화면" width="2640" height="300" loading="lazy"></figure>
+  <div class="cols"><div><h3>쉬는 날과 지난 시각은 눌리지 않습니다</h3><p>월요일에는 휴무라고 적고, 오늘이라면 이미 지난 시각도 닫아 둡니다. 예약을 받은 다음 전화해서 되돌리는 일을 줄이려는 것입니다.</p></div>
+  <div><h3>자리 이름은 손님이 부르는 말로</h3><p>테이블 번호 대신 바, 벽 쪽 테이블, 가운데 테이블, 안쪽 방이라고 적었습니다. 처음 온 손님도 어디에 앉을지 그려 볼 수 있습니다.</p></div></div>
+</section>
+
+<section class="menu">
+  <figure><img src="media/menu-as-text.webp" alt="칵테일 네 잔 옆에 이름과 재료, 가격이 글자로 적힌 메뉴 화면" width="2000" height="1192" loading="lazy"></figure>
+  <div><h2>메뉴판은<br>그림 말고 글자로</h2><p>메뉴판 사진을 올리면 휴대폰에서 글씨가 깨알만 해지고, 가격 하나를 고칠 때도 그림을 다시 만들어야 합니다. 데모의 메뉴는 이름과 재료, 가격이 모두 글자라서 화면 크기에 맞춰 줄이 바뀌고 검색에도 읽힙니다.</p></div>
+</section>
+
+<section class="sec cost">
+  <h2>제작비용은 여기서 갈립니다</h2>
+  <p class="lead">식당 홈페이지의 비용은 화면 수보다 예약을 어디까지 직접 받는지에 따라 크게 달라집니다. 금액은 아래 네 가지를 듣고 나서 정합니다.</p>
+  <table><thead><tr><th scope="col"><span class="sr">항목</span></th><th scope="col">가볍게</th><th scope="col">손이 더 가는 쪽</th></tr></thead><tbody>
+  <tr><th scope="row">예약</th><td>전화나 네이버 예약으로 보내기</td><td>자리와 시각을 홈페이지에서 받기</td></tr>
+  <tr><th scope="row">메뉴</th><td>바뀔 때마다 글자만 교체</td><td>직원이 직접 고치는 관리 화면</td></tr>
+  <tr><th scope="row">사진</th><td>가지고 있는 사진 쓰기</td><td>음식과 공간을 새로 촬영</td></tr>
+  <tr><th scope="row">매장</th><td>한 곳</td><td>지점마다 메뉴와 자리가 다름</td></tr></tbody></table>
+</section>
+
+<section class="law2" data-film="media/wine.mp4"><img src="media/wine.webp" alt="" width="1600" height="900" loading="lazy">
+  <div class="law"><h2>술은 소개와<br>예약까지만</h2><p>통신판매 승인을 받지 않은 곳이 인터넷에서 술을 알릴 때는 배송과 결제 방법, 계좌번호, 주문 전화번호 같은 판매 정보나 장바구니를 넣을 수 없다는 고시가 있습니다. 그래서 데모의 칵테일 메뉴에는 담기 단추가 없습니다. 음식과 함께 술을 배달할 때는 따로 정해진 조건이 있으니 시작하기 전에 확인하세요.</p>
+  <small>국세청고시 제2024-41호, 2025년 1월 1일 시행. 2026년 12월 29일에 <a href="https://nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1339332" rel="noopener">국세청 고시 안내</a>와 국가법령정보센터에서 확인했습니다.</small></div>
+</section>
+
+<section class="room"><img src="media/bar-room.webp" alt="초록 벽 앞에 아치형 술장 세 개와 긴 바가 놓인 밤의 정원 실내 그림" width="1920" height="1080" loading="lazy">
+  <div class="diff"><h2>데모에서 가짜인 것</h2><p>촛불이 켜진 자리는 실제 예약이 아니라 계산으로 만든 것이고, 예약을 눌러도 가게로 전해지지 않습니다. 문을 연 가게에 쓰려면 예약을 저장하고 직원 휴대폰으로 알리는 일, 전화로 받은 예약까지 한곳에 적는 관리 화면이 더 필요합니다.</p></div>
+</section>
+
+<section class="prep mcard"><div class="card"><h2>먼저 챙겨 둘 것</h2><ul id="list">
+    <li>자리마다 앉는 최소 인원과 최대 인원</li>
+    <li>자리 위치가 보이는 평면도나 손그림</li>
+    <li>쉬는 날, 첫 예약과 마지막 예약 시각</li>
+    <li>한 팀이 보통 머무는 시간</li>
+    <li>메뉴 이름, 재료, 가격을 적은 표</li>
+    <li>해가 진 뒤 조명만 켜고 찍은 실내 사진</li>
+    <li>대표 음식 세 가지의 가까운 사진</li>
+    <li>예약 변경과 취소, 노쇼에 대한 기준</li></ul><button class="copybtn" type="button" data-of="#list">목록 복사하기</button></div></section>
+
+<section class="sec end">
+  <div class="noneed"><h2>만들지 않아도 될 때</h2><p>점심 장사가 대부분이고 예약을 거의 받지 않는다면 지도 앱에 사진과 메뉴를 빠짐없이 올리는 것으로 충분합니다. 예약이 있어도 네이버 예약의 시간표로 문제가 없다면 그대로 쓰세요. 바와 테이블, 안쪽 방처럼 자리마다 분위기가 달라 손님이 골라 앉는 가게라면 홈페이지가 할 일이 있습니다.</p></div>
+  <dl class="qa">
+    <div><dt>메뉴와 가격은 제가 바꿀 수 있나요?</dt><dd>고치는 화면을 함께 만들면 됩니다. 한 해에 두세 번 바꾸는 정도라면 표 하나만 고쳐 올리는 방법이 더 가볍습니다.</dd></div>
+    <div><dt>예약금을 받을 수 있나요?</dt><dd>결제 대행사와 계약하면 붙일 수 있습니다. 그 전에 예약금 액수와 돌려주는 기준부터 정해야 합니다. 이 데모에는 결제가 들어 있지 않습니다.</dd></div>
+    <div><dt>배달이나 포장 주문도 되나요?</dt><dd>음식 포장 주문은 따로 화면을 만들 수 있습니다. 배달이 많다면 이미 쓰는 배달 앱으로 연결하는 편이 운영하기 쉽습니다. 술이 끼면 위에 적은 고시부터 확인해야 합니다.</dd></div>
+  </dl>
+</section>
+
+<section class="next" data-film="media/candles.mp4">
+  <img src="media/candles.webp" alt="" width="1600" height="900" loading="lazy">
+  <div class="in"><h2>촛불이 켜진 자리를<br>골라 보세요</h2><div class="go"><a class="btn" href="../../bar/">밤의 정원 데모 열어 보기</a><a href="../../#ask">우리 가게 이야기 보내기</a></div>
+  <div class="also"><span>다른 업종은 이렇게 풀었습니다</span><a href="../pension/">날짜를 고르는 펜션·숙소</a><a href="../brand-shop/">향을 골라 주는 향수 브랜드</a></div>
+  <div class="foot"><a href="../../">웹마카세</a><a href="../">업종별 홈페이지 예시</a><span>밤의 정원은 가상의 가게로 만든 콘셉트 작업입니다.</span></div></div>
+</section>
+</main>
+<script type="module" src="../case.js"></script>
+</body>
+</html>

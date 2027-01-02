@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>반듯상자, 종이 한 장이 일어섭니다</title>
+<meta name="description" content="100장부터 만드는 맞춤 상자 공장 반듯상자. 가로, 세로, 높이를 넣으면 전개도와 예상 금액, 출고일이 바로 나옵니다.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:site_name" content="반듯상자"><meta property="og:title" content="반듯상자, 종이 한 장이 일어섭니다"><meta property="og:description" content="100장부터 만드는 맞춤 상자 공장 반듯상자. 크기를 넣으면 전개도와 예상 금액, 출고일이 바로 나옵니다."><meta property="og:image" content="https://huichan1209.github.io/factory-box/media/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#74b8e4">
+<style id="vto">@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script src="vt.js"></script>
+<link rel="preload" as="image" href="media/open0.webp" media="(min-aspect-ratio:4/5)" fetchpriority="high"><link rel="preload" as="image" href="media/open0-m.webp" media="(max-aspect-ratio:4/5)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Limelight&family=Noto+Sans+KR:wght@350;400;500&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="shell.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 12h20v16H6z' fill='%23f0958a'/%3E%3Cpath d='M6 12 2 5h11l3 7zM26 12l4-7H19l-3 7z' fill='%234c97cf'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"lenis":"../vendor/lenis/lenis.min.mjs","three":"../vendor/three/build/three.module.js"}}</script>
+<meta property="og:url" content="https://huichan1209.github.io/factory-box/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#quote">견적으로 바로 가기</a>
+<header class="top" id="top">
+  <a class="brand" href="#stage">반듯상자</a>
+  <nav aria-label="주요 메뉴"><a href="#types">상자</a><a href="#board">종이</a><a href="#quote">견적</a></nav>
+  <button class="calm" id="calm" type="button" aria-pressed="false">움직임 멈추기</button><button class="nav-b later" type="button" data-menu>메뉴</button>
+</header>
+
+<main>
+<section class="stage" id="stage" aria-label="반듯상자가 만드는 상자">
+  <span class="anchor" id="types"></span><span class="anchor" id="board"></span>
+  <div class="pin">
+    <picture class="poster"><source media="(max-aspect-ratio:4/5)" srcset="media/open0-m.webp"><img src="media/open0.webp" alt="" width="1280" height="800" fetchpriority="high"></picture>
+    <canvas id="film" aria-hidden="true"></canvas>
+
+    <article class="cap hero" data-cap="hero">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/hero-m.webp"><img src="media/hero.webp" alt="햇빛 아래 색종이 상자로 지은 거리. 뚜껑이 열린 분홍 탑과 노란 집, 파란 창문 위로 반듯상자라는 흰 글자가 줄에 매달려 있다" loading="lazy" width="1920" height="1200"></picture>
+      <h1 class="sr">반듯상자</h1>
+      <div class="txt"><p class="lead">종이 한 장이 <br>일어섭니다</p><a class="btn" href="#quote">견적 내기</a></div>
+    </article>
+
+    <article class="cap inside" data-cap="inside"><p class="big"><span lang="en">Inside</span>상자 안입니다</p></article>
+
+    <article class="cap dieline" data-cap="flat">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/flat-m.webp"><img src="media/flat.webp" alt="벽이 모두 넘어가 납작하게 펼쳐진 파란 상자 전개도" loading="lazy" width="1280" height="800"></picture>
+      <div class="txt"><h2>펼치면 <br>종이 한 장</h2><p>칼이 지나가면 창이 되고, <br>눌러 두면 접히는 자리가 됩니다. <br>도면은 저희가 그립니다.</p></div>
+      <ul class="marks" aria-label="전개도 읽는 법"><li data-u=".710" data-v=".222" data-mu=".601" data-mv=".255" data-side="r">자르는 선</li><li data-u=".716" data-v=".875" data-mu=".606" data-mv=".561" data-side="r">접는 선</li><li data-u=".414" data-v=".362" data-mu=".402" data-mv=".592" data-side="l">날개</li></ul>
+    </article>
+
+    <article class="cap type t1" data-cap="mail">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/mail-m.webp"><img src="media/mail.webp" alt="뚜껑을 연 분홍색 골판지 택배 상자. 뒤쪽 파란 벽에 종이 글자 MAILER가 붙어 있다" loading="lazy" width="1920" height="1200"></picture>
+      <div class="txt"><h2>택배 상자</h2><p>테이프 없이 닫히는 골판지 상자입니다. <br>여는 순간 안쪽 색이 먼저 보입니다.</p><p class="from"><span>100장부터, </span>한 장 1,000원대</p><p class="go"><a class="line" href="mailer/">자세히 보기</a><a class="line" href="#quote" data-pick="mail" aria-label="택배 상자 견적 내기">견적 내기</a></p></div>
+    </article>
+    <article class="cap type t2" data-cap="tuck">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/tuck-m.webp"><img src="media/tuck.webp" alt="높이가 다른 단상자 네 개가 노란 방에 서 있다. 벽에는 종이 글자 CARTON" loading="lazy" width="1920" height="1200"></picture>
+      <div class="txt"><h2>단상자</h2><p>화장품, 비누, 차처럼 <br>작은 물건이 서는 자리입니다. <br>납작하게 접힌 채로 도착합니다.</p><p class="from"><span>100장부터, </span>한 장 800원대</p><p class="go"><a class="line" href="carton/">자세히 보기</a><a class="line" href="#quote" data-pick="tuck" aria-label="단상자 견적 내기">견적 내기</a></p></div>
+    </article>
+    <article class="cap type t3" data-cap="rigid">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/rigid-m.webp"><img src="media/rigid.webp" alt="뚜껑을 열어 세워 둔 크림색 싸바리 상자와 작은 초록 상자. 벽에는 종이 글자 RIGID" loading="lazy" width="1920" height="1200"></picture>
+      <div class="txt"><h2>싸바리 상자</h2><p>두꺼운 합지를 색지로 감쌉니다. <br>선물을 꺼낸 뒤에도 <br>서랍 속에 남는 상자입니다.</p><p class="from"><span>100장부터, </span>한 장 3,000원대</p><p class="go"><a class="line" href="rigid/">자세히 보기</a><a class="line" href="#quote" data-pick="rigid" aria-label="싸바리 상자 견적 내기">견적 내기</a></p></div>
+    </article>
+    <article class="cap type t4" data-cap="gable">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/gable-m.webp"><img src="media/gable.webp" alt="아치문이 난 초록색 집 모양 손잡이 상자. 뒤쪽 담장 위에 종이 글자 GABLE이 서 있다" loading="lazy" width="1920" height="1200"></picture>
+      <div class="txt"><h2>손잡이 상자</h2><p>지붕을 접으면 손잡이가 됩니다. <br>케이크도 답례품도 <br>쇼핑백 없이 들고 갑니다.</p><p class="from"><span>100장부터, </span>한 장 1,000원대</p><p class="go"><a class="line" href="gable/">자세히 보기</a><a class="line" href="#quote" data-pick="gable" aria-label="손잡이 상자 견적 내기">견적 내기</a></p></div>
+    </article>
+    <article class="cap board" data-cap="edge" id="boards">
+      <picture class="still"><source media="(max-aspect-ratio:4/5)" srcset="media/edge-m.webp"><img src="media/edge.webp" alt="색색의 판지와 골판지를 쌓아 올린 단면. 물결 모양 심이 줄지어 보인다" loading="lazy" width="1920" height="1200"></picture>
+      <div class="txt"><h2>단면을 보면 <br>쓸 곳이 보입니다</h2><div><ul class="blist" id="blist"></ul><a class="line" href="paper/">일곱 가지 종이 비교하기</a></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="quote" id="quote" aria-labelledby="quoteT">
+  <div class="box3d"><button class="unfold" type="button">펼쳐 보기</button></div>
+  <h2 id="quoteT"><span lang="en">Your box</span>크기를 넣으면 상자가 섭니다</h2>
+  <div class="panel">
+    <fieldset class="kinds"><legend class="sr">상자 종류</legend></fieldset>
+    <div class="dims"></div>
+    <div class="row two"><fieldset><legend>바깥 색</legend><div class="sws out"></div></fieldset><fieldset><legend>안쪽 색</legend><div class="sws in"></div></fieldset></div>
+    <div class="row"><fieldset><legend>종이</legend><div class="opts boards"></div></fieldset><fieldset><legend>인쇄</legend><div class="opts prints"></div></fieldset></div>
+    <div class="row qty"><label for="qty">수량</label><span class="step"><button type="button" data-s="-1" aria-label="수량 줄이기">−</button><input id="qty" type="number" inputmode="numeric" min="100" max="10000" step="100" aria-describedby="qtyH"><button type="button" data-s="1" aria-label="수량 늘리기">+</button></span><small id="qtyH">100장부터 10,000장까지</small></div>
+    <div class="result">
+      <div class="price"><span class="lab">한 장</span><strong class="each"></strong><span class="sum"></span></div>
+      <div class="sheet"></div>
+      <ul class="facts"></ul>
+      <div class="acts"><a class="btn ask-btn" href="quote/#request" data-go="quote/">이대로 상담 신청</a><button class="line copy" type="button">견적 복사</button></div>
+      <small class="note">부가세를 뺀 예시 단가입니다. 출고일은 주말을 뺀 날짜이고, 공휴일이 끼면 하루씩 밀립니다.</small>
+      <p class="live sr" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="hundred" id="hundred" aria-labelledby="hundredT">
+  <div class="hpin">
+    <picture><source media="(max-aspect-ratio:2/3)" srcset="media/hundred-m.webp"><img src="media/hundred.webp" alt="뚜껑이 열린 작은 상자 백 개가 줄지어 서서 숫자 100을 이룬다" loading="lazy" decoding="async" width="1280" height="800"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="htxt"><h2 id="hundredT">백 장이면 <br>시작합니다</h2><div><p>세어 보셔도 됩니다. 이 숫자는 상자 백 개로 썼습니다. 첫 주문은 이만큼이면 충분합니다.</p><a class="line" href="#quote" data-qty="100">백 장으로 견적 내기</a></div></div>
+  </div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="askT">
+  <h2 id="askT"><span lang="en">Knock, knock</span>많이 묻는 네 가지, 문을 열어 보세요</h2>
+  <div class="wall"><picture><source media="(max-aspect-ratio:4/5),(max-width:759px)" srcset="media/door-m/00.webp"><img src="media/door/00.webp" alt="" loading="lazy" decoding="async" width="1920" height="1200"></picture><canvas aria-hidden="true"></canvas>
+  <ul class="doors">
+    <li><button type="button" aria-expanded="false" aria-controls="an0">한 개만 먼저 <br>받아 볼 수 있나요</button><p id="an0">네. 칼판을 만들기 전에 한 개를 잘라 보내 드립니다. 물건을 넣어 보고 1 mm 단위로 고친 다음 본 생산에 들어갑니다. 샘플은 한 개 15,000원이고 주문하시면 빼 드립니다.</p></li>
+    <li><button type="button" aria-expanded="false" aria-controls="an1">도면이 <br>없어도 되나요</button><p id="an1">물건의 가로, 세로, 높이만 알려 주세요. 전개도는 저희가 그립니다. 로고는 AI나 PDF 파일이 가장 좋고, 사진뿐이라면 다시 그릴 수 있는지 먼저 봅니다.</p></li>
+    <li><button type="button" aria-expanded="false" aria-controls="an2">다시 주문하면 <br>더 싸지나요</button><p id="an2">칼판을 2년 동안 보관합니다. 같은 크기로 다시 주문하시면 칼판값이 빠지고, 출고도 이틀쯤 빨라집니다.</p></li>
+    <li><button type="button" aria-expanded="false" aria-controls="an3">배송은 <br>어떻게 오나요</button><p id="an3">50장씩 묶어 500장까지는 택배로, 그보다 많으면 화물로 갑니다. 싸바리 상자는 접히지 않아서 부피만큼 화물비가 더 듭니다.</p></li>
+  </ul></div>
+</section>
+
+<footer class="night" id="night">
+  <div class="npin">
+    <picture><source media="(max-aspect-ratio:4/5)" srcset="media/eve-m.webp"><img decoding="async" src="media/eve.webp" alt="" loading="lazy" width="1920" height="1200"></picture>
+    <picture><source media="(max-aspect-ratio:4/5)" srcset="media/dusk-m.webp"><img decoding="async" class="lamps" src="media/dusk.webp" alt="해가 진 종이 거리를 지붕 높이에서 내려다본 모습. 뚜껑이 열린 상자 집마다 불이 켜졌고 하늘에는 종이 달이 줄에 매달려 있다" loading="lazy" width="1920" height="1200"></picture>
+    <div class="ntxt">
+      <p class="nlead"><span lang="en">Lights out <br>at six</span>공장 불은 여섯 시에 끕니다</p>
+      <dl><div><dt>문의</dt><dd><a href="tel:020000000">02-000-0000</a></dd></div><div><dt>상담</dt><dd>평일 9시부터 18시</dd></div><div><dt>공장</dt><dd>경기도 파주시 종이마을길 12, 1층</dd></div></dl>
+      <ul class="ways"><li><a href="mailer/">택배 상자</a></li><li><a href="carton/">단상자</a></li><li><a href="rigid/">싸바리 상자</a></li><li><a href="gable/">손잡이 상자</a></li><li><a href="paper/">종이와 후가공</a></li><li><a href="day/">공장의 하루</a></li><li><a href="quote/">견적과 상담 신청</a></li></ul>
+      <p class="fine">가상의 브랜드로 제작한 콘셉트 데모입니다. <br><a href="../">포트폴리오로 돌아가기</a><a href="../homepage/manufacturing/">이 화면을 만든 이야기</a></p>
+    </div>
+  </div>
+</footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>

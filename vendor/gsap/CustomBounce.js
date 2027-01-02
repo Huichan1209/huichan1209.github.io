@@ -1,0 +1,8 @@
+/*!
+ * CustomBounce 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/var r,V,w,d=function(){return r||typeof window<"u"&&(r=window.gsap)&&r.registerPlugin&&r},F=function(t){r=d(),w=r&&r.parseEase("_CE"),w?(V=1,r.parseEase("bounce").config=function(o){return typeof o=="object"?B("",o):B("bounce("+o+")",{strength:+o})}):t&&console.warn("Please gsap.registerPlugin(CustomEase, CustomBounce)")},G=function(t){var o=t.length,m=1/t[o-2],l=1e3,_;for(_=2;_<o;_+=2)t[_]=~~(t[_]*m*l)/l;t[o-2]=1},H=1,B=function(t,o){if(V||F(1),o=o||{},H){var m=.999,l=Math.min(m,o.strength||.7),_=l,e=(o.squash||0)/100,z=e,D=1/.03,I=.2,A=1,f=.1,i=[0,0,.07,0,.1,1,.1,1],c=[0,0,0,0,.1,0,.1,0],S,j,n,b,u,s,E;for(u=0;u<200&&(I*=_*((_+1)/2),A*=l*l,s=f+I,n=f+I*.49,b=1-A,S=f+A/D,j=n+(n-S)*.8,e&&(f+=e,S+=e,n+=e,j+=e,s+=e,E=e/z,c.push(f-e,0,f-e,E,f-e/2,E,f,E,f,0,f,0,f,E*-.6,f+(s-f)/6,0,s,0),i.push(f-e,1,f,1,f,1),e*=l*l),i.push(f,1,S,b,n,b,j,b,s,1,s,1),l*=.95,D=A/(s-j),f=s,!(b>m));u++);if(o.endAtStart&&o.endAtStart!=="false"){if(n=-.1,i.unshift(n,1,n,1,-.07,0),z)for(e=z*2.5,n-=e,i.unshift(n,1,n,1,n,1),c.splice(0,6),c.unshift(n,0,n,0,n,1,n+e/2,1,n+e,1,n+e,0,n+e,0,n+e,-.6,n+e+.033,0),u=0;u<c.length;u+=2)c[u]-=n;for(u=0;u<i.length;u+=2)i[u]-=n,i[u+1]=1-i[u+1]}return e&&(G(c),c[2]="C"+c[2],w(o.squashID||t+"-squash","M"+c.join(","))),G(i),i[2]="C"+i[2],w(t,"M"+i.join(","))}},k=(function(){function C(t,o){this.ease=B(t,o)}return C.create=function(o,m){return B(o,m)},C.register=function(o){r=o,F()},C})();d()&&r.registerPlugin(k),k.version="3.15.1";export{k as CustomBounce,k as default};

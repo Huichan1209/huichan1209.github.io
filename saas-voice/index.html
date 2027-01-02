@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>받아적음, 말이 흘러가기 전에</title>
+<meta name="description" content="회의에서 나온 말을 결정, 할 일, 질문으로 나눠 적는 회의 기록 서비스. 샘플 회의를 틀면 한 줄씩 갈라지는 모습을 바로 볼 수 있습니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2443e6">
+<meta property="og:type" content="website"><meta property="og:site_name" content="받아적음"><meta property="og:title" content="받아적음, 말이 흘러가기 전에"><meta property="og:description" content="회의에서 나온 말을 결정, 할 일, 질문으로 나눠 적습니다."><meta property="og:image" content="https://huichan1209.github.io/saas-voice/media/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script src="vt.js"></script>
+<link rel="preload" as="image" href="media/hero.webp" media="(min-aspect-ratio:4/5)" fetchpriority="high"><link rel="preload" as="image" href="media/hero-m.webp" media="(max-aspect-ratio:4/5)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/gasoek.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/suit.woff2" crossorigin>
+<link rel="stylesheet" href="shell.css"><link rel="stylesheet" href="home.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 6c5-5 9 4 14 0s9-3 14 0v20c-5-4-9 3-14 0s-9 4-14 0z' fill='%231c36dc'/%3E%3Cpath d='M8 13h16M8 19h10' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://huichan1209.github.io/saas-voice/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#play">샘플 회의로 바로 가기</a>
+<header class="top on-silk" id="top">
+  <a class="brand" href="./">받아적음</a>
+  <nav id="nav" aria-label="주요 메뉴"><a href="#play">샘플 회의</a><a href="meeting/">직접 나눠 보기</a><a href="price/">요금</a></nav>
+  <button class="calm" id="calm" type="button" aria-pressed="false">움직임 멈추기</button><button class="menu-b" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+</header>
+<main>
+<section class="stage" id="stage">
+  <div class="pin">
+    <div class="silk" id="silk" data-hero><picture><source media="(max-aspect-ratio:4/5)" srcset="media/hero-m.webp"><img src="media/hero.webp" alt="파도치는 코발트빛 비단 위에 크게 찍힌 흰 글자, 받아적음" width="1920" height="1200" fetchpriority="high"></picture></div>
+    <article class="note" id="note" aria-labelledby="noteT"><div class="in"></div></article>
+    <div class="cap hero on-silk on" data-cap="hero"><picture class="st"><source media="(max-aspect-ratio:4/5)" srcset="media/hero-m.webp"><img src="media/hero.webp" alt="코발트빛 비단 위에 크게 찍힌 흰 글자, 받아적음" loading="lazy" width="1920" height="1200"></picture><h1 class="sr">받아적음</h1><p class="lead">말이 흘러가기 전에</p><a class="btn" href="#play">샘플 회의 틀어 보기</a></div>
+    <div class="cap shape on-silk" data-cap="shape"><picture class="st"><source media="(max-aspect-ratio:4/5)" srcset="media/shape-m.webp"><img src="media/shape.webp" alt="비단 아래에서 솟아오른 글자, 금요일" loading="lazy" width="1920" height="1200"></picture><h2>한 번 나온 말도 <br>모양이 남습니다</h2><p>&ldquo;금요일 열한 시에 열어요.&rdquo; <br>1분 48초에 한 번 나온 말입니다. 대화는 곧 포스터 얘기로 넘어갔습니다.</p></div>
+    <div class="cap talk" data-cap="talk"><picture class="st"><source media="(max-aspect-ratio:4/5)" srcset="media/talk-m.webp"><img src="media/talk.webp" alt="흰 비단에 빼곡히 찍힌 회의 전문. 열한 줄에 노랑, 파랑, 분홍이 깔려 있다" loading="lazy" width="1920" height="1200"></picture><div><h2>32분을 말했고 <br>남길 것은 열한 줄</h2></div></div>
+    <div class="cap bands" data-cap="bands"><picture class="st"><source media="(max-aspect-ratio:4/5)" srcset="media/bands-m.webp"><img src="media/bands.webp" alt="노랑, 파랑, 분홍 비단 리본 세 장. 결정, 할 일, 질문이라고 찍혀 있다" loading="lazy" width="1920" height="1200"></picture>
+      <div class="b1"><p>정한 것만 남깁니다. <br>나중에 바뀌면 바뀐 자리도 보입니다.</p><a class="line" href="decision/">결정 보기</a></div>
+      <div class="b2 on-silk"><p>누가 언제까지 하는지 <br>한 줄에 한 사람씩 적습니다.</p><a class="line" href="task/">할 일 보기</a></div>
+      <div class="b3"><p>답을 못 들은 물음은 <br>답이 올 때까지 남아 있습니다.</p><a class="line" href="question/">질문 보기</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="play" id="play" aria-labelledby="playT" data-on="t">
+  <div class="silk" id="reel"><picture><source media="(max-aspect-ratio:4/5)" srcset="media/reel-m.webp"><img src="media/reel.webp" alt="" loading="lazy" width="1920" height="1200"></picture></div>
+  <div class="left">
+    <div class="ph"><h2 id="playT">회의를 틀어 보세요</h2><p>미리 적어 둔 샘플 회의입니다. 소리 없이 글로 흐르고, 32분을 1분 남짓으로 줄였습니다.</p></div>
+    <p class="said" aria-live="off"></p>
+    <div class="deck">
+      <button class="go" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i1" d="M7 4.5v15l12.5-7.5z"/><path class="i2" d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg><span>재생</span></button>
+      <div class="rl"><p class="now"><span class="who"></span><output class="clock">00:00</output></p><div class="rail"><div class="ticks" aria-hidden="true"></div><input type="range" min="0" max="1920" step="1" value="0" aria-label="회의 시각"></div></div>
+    </div>
+  </div>
+  <div class="right"><div class="cols"></div>
+  <div class="pf"><button class="line copy" type="button">정리한 내용 복사</button><a class="line" href="meeting/">내 메모로 해 보기</a><p class="sr" role="status"></p></div></div>
+</section>
+
+<section class="cost tape" id="cost" aria-labelledby="costT">
+  <picture class="gr"><source media="(max-aspect-ratio:4/5)" srcset="media/rose-m.webp"><img src="media/rose.webp" alt="" loading="lazy" width="1920" height="1200"></picture>
+  <div class="ct"><div><h2 id="costT">말한 시간만큼만</h2><p>사람 수로 받지 않습니다. 한 달에 회의하는 시간만큼 줄자를 당겨 보세요.</p></div>
+    <div class="won"><strong></strong><span></span></div></div>
+  <div class="pull"><div class="silk"><picture><source media="(max-aspect-ratio:4/5)" srcset="media/tape-m.webp"><img src="media/tape.webp" alt="" loading="lazy" width="1600" height="485"></picture></div>
+    <input type="range" min="1" max="80" step="1" value="60" aria-label="한 달 회의 시간"><output class="h" aria-hidden="true"></output></div>
+  <p class="cf"><a class="btn" href="price/">요금 자세히 보기</a><small>부가세를 뺀 예시 금액입니다.</small></p>
+</section>
+
+<div class="tail">
+<section class="ask" aria-labelledby="askT">
+  <picture class="sk"><source media="(max-aspect-ratio:4/5)" srcset="media/ask-m.webp"><img src="media/ask.webp" alt="흰 비단에 찍힌 파란 영문, Off the record?" loading="lazy" width="1920" height="1200"></picture>
+  <div class="q"><h2 id="askT">적어도 괜찮을까요</h2>
+  <dl>
+    <div><dt>녹음한 소리는 어디에 두나요</dt><dd>글로 옮긴 뒤 24시간이 지나면 지웁니다. 더 두고 싶은 회의만 골라 90일까지 늘릴 수 있습니다.</dd></div>
+    <div><dt>잘못 나눈 줄은 어떻게 하나요</dt><dd>줄을 눌러 결정, 할 일, 질문 가운데 하나로 옮기면 됩니다. 원래 말은 그대로 남아서 언제든 돌아가 볼 수 있습니다.</dd></div>
+    <div><dt>참석자에게 먼저 알려야 하나요</dt><dd>네. 회의를 시작할 때 기록한다는 안내가 모두의 화면에 뜹니다. 한 명이라도 원하지 않으면 바로 끌 수 있습니다.</dd></div>
+  </dl></div>
+</section>
+
+<section class="end" id="end" aria-label="마무리">
+  <div class="pin">
+    <div class="silk" id="endsilk"><picture><source media="(max-aspect-ratio:4/5)" srcset="media/end-m.webp"><img src="media/end.webp" alt="노란 비단 위에 크게 찍힌 파란 글자, 여기까지" loading="lazy" width="1920" height="1200"></picture></div>
+    <div class="cap" data-cap="foot"><picture class="st"><source media="(max-aspect-ratio:4/5)" srcset="media/end-m.webp"><img src="media/end.webp" alt="노란 비단 위에 크게 찍힌 파란 글자, 여기까지" loading="lazy" width="1920" height="1200"></picture><footer class="foot"></footer></div>
+  </div>
+</section>
+</div>
+</main>
+<script type="module" src="home.js"></script>
+</body>
+</html>

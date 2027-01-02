@@ -1,0 +1,30 @@
+// 고른 상자를 페이지 사이에서 기억합니다. 이 브라우저 탭 안에만 남고 어디로도 보내지 않습니다.
+import { TYPES, BOARDS, PRINTS, calc, ship, won } from './price.js';
+export { TYPES, BOARDS, PRINTS, calc, ship, won };
+export const COLORS = [['coral', '산호', '#F7ADA0'], ['terra', '벽돌', '#E07E60'], ['butter', '버터', '#FDE0A0'], ['cream', '크림', '#FDF3E8'], ['sky', '하늘', '#8CC7E8'], ['blue', '파랑', '#4C97CF'], ['green', '솔잎', '#2F7F72'], ['kraft', '크라프트', '#D9AE7E']];
+export const HEX = Object.fromEntries(COLORS.map(c => [c[0], c[2]])), colorName = k => COLORS.find(c => c[0] === k)[1];
+export const FIRST = { mail: ['coral', 'butter'], tuck: ['sky', 'blue'], rigid: ['cream', 'blue'], gable: ['green', 'butter'] };
+export const PAGE = { mail: 'mailer', tuck: 'carton', rigid: 'rigid', gable: 'gable' }, EN = { mail: 'Mailer', tuck: 'Carton', rigid: 'Rigid', gable: 'Gable' };
+export const fresh = t => { const [w, d, h] = TYPES[t].dim; return { type: t, w, d, h, board: TYPES[t].boards[0], print: 'none', qty: 300, out: FIRST[t][0], in: FIRST[t][1] }; };
+// anything read back is checked against today's limits before it is used
+export function sane(s) { const own = (o, k) => Object.hasOwn(o, String(k)); if (!s || !own(TYPES, s.type)) return null; const f = fresh(s.type), T = TYPES[s.type], num = (v, [a, b], d) => Number.isFinite(+v) ? Math.min(b, Math.max(a, Math.round(+v))) : d; return { type: s.type, w: num(s.w, T.lim[0], f.w), d: num(s.d, T.lim[1], f.d), h: num(s.h, T.lim[2], f.h), board: T.boards.includes(s.board) ? s.board : f.board, print: own(PRINTS, s.print) ? s.print : f.print, qty: num(s.qty, [100, 10000], f.qty), out: own(HEX, s.out) ? s.out : f.out, in: own(HEX, s.in) ? s.in : f.in }; }
+export const load = () => { try { return sane(JSON.parse(sessionStorage.getItem('bandeut'))); } catch { return null; } };
+export const save = q => { try { const { type, w, d, h, board, print, qty, out, in: i } = q; const s = { type, w, d, h, board, print, qty, out, in: i }; sessionStorage.setItem('bandeut', JSON.stringify(s)); const m = JSON.parse(sessionStorage.getItem('bandeut-each') || '{}'); m[type] = s; sessionStorage.setItem('bandeut-each', JSON.stringify(m)); } catch {} };
+// the last box of one kind, with the quantity chosen most recently
+export const kept = t => { let s = null; try { s = JSON.parse(sessionStorage.getItem('bandeut-each') || '{}')[t]; } catch {} const q = sane(s) || fresh(t), l = load(); if (l) q.qty = l.qty; return q; };
+export const link = q => '?' + new URLSearchParams({ box: PAGE[q.type], w: q.w, d: q.d, h: q.h, board: q.board, print: q.print, qty: q.qty, out: q.out, in: q.in });
+export const fromUrl = () => { const u = new URLSearchParams(location.search), t = Object.keys(PAGE).find(k => PAGE[k] === u.get('box')); if (!t) return null; const o = kept(t); for (const k of ['w', 'd', 'h', 'board', 'print', 'qty', 'out', 'in']) if (u.has(k)) o[k] = u.get(k); return sane(o); };
+export const day = d => `${d.getMonth() + 1}월 ${d.getDate()}일 ${'일월화수목금토'[d.getDay()]}요일`;
+export const summary = q => { const r = calc(q); return `반듯상자 예상 견적\n${TYPES[q.type].name} ${q.w} × ${q.d} × ${q.h} mm, ${q.qty.toLocaleString('ko-KR')}장\n종이 ${BOARDS[q.board].n}, 인쇄 ${PRINTS[q.print].n}, 바깥 ${colorName(q.out)}, 안쪽 ${colorName(q.in)}\n한 장 ${won(r.each)}, 합계 ${won(r.total)} (부가세 별도, 예시 단가)\n출고 예정 ${day(ship(r.days))}`; };
+export async function copy(text) { try { await navigator.clipboard.writeText(text); return true; } catch { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); const ok = document.execCommand('copy'); t.remove(); return ok; } }
+
+// the flat shape of a box, and one printing sheet with the flats lying on it
+export function dieline({ type, w, d, h, out }) { const c = HEX[out], cut = `fill="${c}" stroke="#4b1a20" stroke-opacity=".32" stroke-width="2.5"`, fold = `fill="none" stroke="${out === 'cream' || out === 'butter' ? '#4b1a20' : '#fff'}" stroke-opacity="${out === 'cream' || out === 'butter' ? .4 : .85}" stroke-width="4" stroke-dasharray="12 8"`; let p = '', l = '';
+  const R = (x, y, a, b) => `M${x} ${y}h${a}v${b}h${-a}z`;
+  if (type === 'mail') { const X = 2 * h + 5; p = R(X, 0, w, 2 * d + 4 * h - 10) + R(X - h, h, w + 2 * h, d) + R(0, h + 8, 2 * h + w + 2 * h + 10, d - 16) + R(X - h * .85, d + 2 * h + 8, w + 1.7 * h, d - 40); l = `M${X} ${h}h${w}M${X} ${h + d}h${w}M${X} ${2 * h + d}h${w}M${X} ${2 * h + 2 * d}h${w}M${X} ${h}v${d}M${X + w} ${h}v${d}`; }
+  else if (type === 'rigid') { p = R(h, 0, w, d + 2 * h) + R(0, h, w + 2 * h, d); l = R(h, h, w, d); }
+  else { const y0 = type === 'tuck' ? d + 15 : .6 * d + 80; p = R(0, y0, 2 * w + 2 * d, h) + `M${2 * w + 2 * d} ${y0 + 6}l15 8v${h - 28}l-15 8z`; const s = [0, w + d]; p += type === 'tuck' ? R(4, 0, w - 8, d + 15) + R(w + d + 4, y0 + h, w - 8, d + 15) + [w, 2 * w + d].map(x => `M${x + 2} ${y0}l6 ${-d * .6}h${d - 16}l6 ${d * .6}zM${x + 2} ${y0 + h}l6 ${d * .6}h${d - 16}l6 ${-d * .6}z`).join('') : s.map(x => `M${x} ${y0}v${-.6 * d}l${w * .16} -78h${w * .68}l${w * .16} 78v${.6 * d}z` + R(x + 4, y0 + h, w - 8, d * .48)).join('') + [w, 2 * w + d].map(x => `M${x} ${y0}l${d / 2} ${-.6 * d}l${d / 2} ${.6 * d}z` + R(x + 4, y0 + h, d - 8, d * .4)).join(''); l = `M0 ${y0}h${2 * w + 2 * d}M0 ${y0 + h}h${2 * w + 2 * d}M${w} ${y0}v${h}M${w + d} ${y0}v${h}M${2 * w + d} ${y0}v${h}M${2 * w + 2 * d} ${y0}v${h}`; }
+  return `<path d="${p}" ${cut}/><path d="${l}" ${fold}/>`; }
+export function sheetSvg(q, r) { const [sw, sh] = r.B.s, turnS = sw < sh, W = turnS ? sh : sw, H = turnS ? sw : sh; let g = ''; const [a, b] = r.flats[0], f = r.fits[0]; const cw = f.turn ? b : a, ch = f.turn ? a : b;
+  for (let i = 0; i < f.c[0]; i++) for (let j = 0; j < f.c[1]; j++) { const x = 10 + i * (cw + 4), y = 10 + j * (ch + 4); const X = turnS ? y : x, Y = turnS ? x : y; const rot = f.turn !== turnS; g += `<g transform="translate(${X} ${Y})${rot ? ` translate(${b} 0) rotate(90)` : ''}">${dieline(q)}</g>`; }
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="종이 한 장에 전개도 ${f.n}개를 앉힌 모습"><rect width="${W}" height="${H}" fill="#fffaf3"/>${g}</svg>`; }

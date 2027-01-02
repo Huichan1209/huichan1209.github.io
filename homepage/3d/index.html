@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D 홈페이지 제작, 어울리는 가게와 사진이 나은 가게</title>
+<meta name="description" content="층마다 가게가 불을 켠 건물과 치수대로 접히는 상자를 직접 움직여 보세요. 3D가 도움이 되는 경우와 사진이 나은 경우를 나눠 적었습니다.">
+<meta name="theme-color" content="#1a2136">
+<meta property="og:image" content="https://huichan1209.github.io/homepage/3d/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a2136'/%3E%3Crect x='11' y='8' width='10' height='16' rx='2' fill='%23f3b7a0'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="media/hero.webp" media="(min-aspect-ratio:1001/1000)" fetchpriority="high">
+<link rel="preload" as="image" href="media/hero-m.webp" media="(max-aspect-ratio:1/1)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="media/display.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="media/text.woff2" crossorigin>
+<link rel="stylesheet" href="../case.css">
+<link rel="stylesheet" href="page.css">
+<script>/* with reduced motion the page keeps the still layout it has without scripts */if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('js')</script>
+<link rel="canonical" href="https://huichan1209.github.io/homepage/3d/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3D 홈페이지 제작, 어울리는 가게와 사진이 나은 가게">
+<meta property="og:description" content="층마다 가게가 불을 켠 건물과 치수대로 접히는 상자를 직접 움직여 보세요. 3D가 도움이 되는 경우와 사진이 나은 경우를 나눠 적었습니다.">
+<meta property="og:url" content="https://huichan1209.github.io/homepage/3d/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"업종별 홈페이지 예시","item":"https://huichan1209.github.io/homepage/"},{"@type":"ListItem","position":2,"name":"3D 홈페이지","item":"https://huichan1209.github.io/homepage/3d/"}]}</script>
+</head>
+<body class="3d" data-crumb="3D 홈페이지">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hd">
+  <a class="home" href="../../">웹마카세</a>
+  <nav aria-label="현재 위치"><a href="../">업종별 홈페이지 예시</a><i aria-hidden="true">›</i><span aria-current="page">3D 홈페이지</span></nav>
+  <a class="to-ask" href="../../#ask">문의하기</a>
+</header>
+<main id="main">
+<section class="hero" data-p>
+  <div class="pin">
+    <div class="win">
+      <picture><source media="(max-aspect-ratio:1/1)" srcset="media/hero-m.webp"><img src="media/hero.webp" alt="노을 지는 호수 위에 층마다 다른 가게가 불을 켠 둥근 건물" width="2200" height="1000" fetchpriority="high"></picture>
+      <picture class="wire"><source media="(max-aspect-ratio:1/1)" srcset="media/wireframe-m.webp"><img src="media/wireframe.webp" alt="같은 건물을 선으로만 그린 3D 모델의 뼈대" width="2200" height="1000"></picture>
+      <i class="seam" aria-hidden="true"></i>
+    </div>
+    <div class="copy">
+      <h1><span class="a">3D 홈페이지,</span> <span class="b">우리 가게에도<br>필요할까</span></h1>
+      <div class="low">
+        <p class="ans">크기나 재질을 돌려 봐야 아는 물건이라면 도움이 됩니다. 메뉴와 위치가 전부인 가게라면 잘 찍은 사진 한 장이 낫습니다.</p>
+        <a class="btn" href="../../">3D 건물 열어 보기</a>
+        <p class="note">건물 안의 가게는 모두 가상의 브랜드입니다. 의뢰받아 납품한 홈페이지가 아니라 콘셉트 작업입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fold" id="fold">
+  <div class="ftext"><h2>크기를 바꿔 보는<br>물건이라면</h2><p>상자, 가구, 간판처럼 치수를 정해 주문하는 물건은 사진으로 다 보여 줄 수 없습니다. 아래 상자는 숫자를 바꾸면 그 크기로 다시 접힙니다. 크기에 따라 값도 달라지는 화면은 <a href="../../factory-box/">상자 공장 반듯상자 데모</a>에 있습니다.</p></div>
+  <div class="stage"><img src="media/folding-box.webp" alt="뚜껑이 반쯤 열린 분홍색 종이 상자, 안쪽은 노란색" width="1440" height="760" loading="lazy"><canvas aria-hidden="true" hidden></canvas>
+    <button class="btn load" type="button">상자를 직접 접어 보기</button></div>
+  <form class="ctrl" hidden aria-label="상자 크기와 접는 정도"><label>가로 <output>240</output>mm<input type="range" name="w" min="120" max="360" value="240"></label><label>세로 <output>180</output>mm<input type="range" name="d" min="100" max="280" value="180"></label><label>높이 <output>90</output>mm<input type="range" name="h" min="40" max="220" value="90"></label><label>접기 <output>64</output>%<input type="range" name="f" min="0" max="100" value="64"></label></form>
+</section>
+
+<section class="gel" data-film="media/magnet-gel.mp4"><img src="media/magnet-gel-nails.webp" alt="검푸른 자석 젤 손톱 위에서 커서를 따라 둥근 빛이 떠 있는 네일샵 데모 화면" width="1440" height="900" loading="lazy">
+  <div><h2>보는 쪽마다<br>달라지는 재질이라면</h2><p>자석 젤, 자개, 보석, 광택 도장은 고개를 돌려야 진짜 색이 보입니다. 네일샵 데모에서는 커서나 손끝을 자석처럼 움직이면 둥근 빛이 따라옵니다. <a href="../../beauty-nail/">손톱달네일에서 빛의 자리를 옮겨 보세요</a></p></div>
+</section>
+
+<section class="seq times" data-p style="--n:4">
+  <div class="pin2">
+    <div class="fr" style="--a:-1;--b:.3"><img src="media/building-day.webp" alt="안개 낀 낮의 호수에 선 건물" width="2200" height="1000" loading="lazy"></div>
+    <div class="fr" style="--a:.3;--b:.64"><img src="media/hero.webp" alt="노을빛 하늘 아래 선 같은 건물" width="2200" height="1000" loading="lazy"></div>
+    <div class="fr" style="--a:.64;--b:2"><img src="media/building-night.webp" alt="별이 뜬 밤에 층마다 불을 켠 같은 건물" width="2200" height="1000" loading="lazy"></div>
+    <div class="tt"><h2>이름을 기억하게<br>해야 한다면</h2><p>이 사이트의 첫 화면은 작업 목록 대신 건물입니다. 층마다 가게가 하나씩 들어가고 낮, 노을, 밤에 따라 하늘과 물빛이 바뀝니다. 여러 곳을 둘러본 손님이 이름은 잊어도 '그 건물 홈페이지'로 기억하게 하려는 것입니다.</p></div>
+  </div>
+</section>
+
+<section class="photo">
+  <figure><img src="media/cocktail-photo-menu.webp" alt="칵테일 네 잔의 그림 옆에 메뉴와 가격이 적힌 바 홈페이지 화면" width="2000" height="1192" loading="lazy"></figure>
+  <div><h2>이럴 때는<br>사진이 낫습니다</h2><p>오늘 메뉴, 찾아오는 길, 예약 시각이 궁금해서 들어온 손님에게 3D는 기다리는 시간일 뿐입니다. 음식은 특히 그렇습니다. 돌려 볼 수 있는 고기보다 막 구운 고기 사진이 맛있어 보입니다.</p><p>사진이 아직 없다면 3D 제작비를 촬영에 쓰는 편을 권합니다.</p></div>
+</section>
+
+<section class="sec record">
+  <h2>11초가 지나도<br>어두웠습니다</h2>
+  <div class="rows">
+    <div><h3>고치기 전</h3><ol><li><img src="media/before-01s.webp" alt="연 지 1초, 불이 꺼진 건물" width="640" height="400" loading="lazy"><span>1초</span></li><li><img src="media/before-07s.webp" alt="7초가 지나도 어두운 화면" width="640" height="400" loading="lazy"><span>7초</span></li><li><img src="media/before-11s.webp" alt="11초에도 불이 켜지지 않은 건물" width="640" height="400" loading="lazy"><span>11초</span></li><li><img src="media/before-16s.webp" alt="16초가 되어서야 불이 켜진 건물" width="640" height="400" loading="lazy"><span>16초</span></li></ol></div>
+    <div><h3>고친 뒤</h3><ol><li><img src="media/after-01s.webp" alt="연 지 1초, 이미 불이 켜진 건물" width="640" height="400" loading="lazy"><span>1초</span></li><li><img src="media/after-07s.webp" alt="7초, 같은 화면이 그대로 이어진다" width="640" height="400" loading="lazy"><span>7초</span></li><li><img src="media/after-11s.webp" alt="11초, 눈이 내리고 창 안의 영상이 움직인다" width="640" height="400" loading="lazy"><span>11초</span></li><li><img src="media/after-16s.webp" alt="16초, 층마다 다른 영상이 이어진다" width="640" height="400" loading="lazy"><span>16초</span></li></ol></div>
+  </div>
+  <p class="cap">이 사이트의 메인 화면을 공개 주소에서 처음 여는 상태로 찍은 기록입니다. 처음 올린 화면은 3D와 영상을 모두 받을 때까지 불이 꺼져 있었습니다. 지금은 완성된 그림 한 장을 먼저 띄우고 3D가 준비되면 같은 자리에 겹칩니다. 2026년 12월 29일에 쟀고, 인터넷 속도에 따라 시간은 달라집니다.</p>
+</section>
+
+<section class="under">
+  <h2>3D가 꺼져도<br>남는 화면</h2>
+  <figure><img src="media/main-without-webgl.webp" alt="3D를 끈 브라우저에서 연 메인 화면, 건물 그림과 글자와 링크가 모두 보인다" width="1440" height="900" loading="lazy"><figcaption>3D 기능을 끈 브라우저로 이 사이트의 메인 화면을 연 모습입니다.</figcaption></figure>
+  <div class="u1"><h3>3D가 안 되는 휴대폰</h3><p>오래된 기기나 절전 상태에서는 3D가 켜지지 않을 수 있습니다. 그때도 같은 건물 그림과 같은 글, 같은 링크가 보이게 했습니다.</p></div>
+  <div class="u2"><h3>움직임이 어지러운 손님</h3><p>기기에서 '동작 줄이기'를 켠 사람에게는 멈춘 화면을 보여 주고, 켜지 않은 사람에게도 언제든 누를 수 있는 멈춤 단추를 둡니다.</p></div>
+  <div class="u3"><h3>검색 로봇</h3><p>구글 문서에는 구글 로봇이 WebGL을 지원하지 않는다고 적혀 있습니다. 그림 속에만 쓴 가게 이름은 읽히지 않으니 이름과 설명, 링크를 HTML 글자로 따로 둡니다. <a href="https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript" rel="noopener">구글 검색 센터의 설명</a></p>
+  <p class="raw"><span class="sr">메인 화면의 HTML에 적힌 글</span><code>&lt;h2&gt;파도결&lt;/h2&gt;<br>&lt;p&gt;새벽부터 밤까지 바다가 흐르고, 묵고 싶은 방의 빈 날짜를 바로 고릅니다.&lt;/p&gt;<br>&lt;a href<span>=</span>&quot;./stay/&quot;&gt;들어가 보기&lt;/a&gt;</code></p></div>
+</section>
+
+<section class="prep bones"><img src="media/wireframe.webp" alt="" width="2200" height="1000" loading="lazy">
+  <div><h2>의뢰하기 전에 모을 것</h2><ul id="list">
+    <li>제품의 가로, 세로, 높이와 바꿀 수 있는 범위</li>
+    <li>앞, 뒤, 옆, 위에서 찍은 사진</li>
+    <li>재질을 가까이에서 찍은 사진과 실제 견본</li>
+    <li>도면이나 3D 파일이 있다면 원본(STEP, OBJ, GLB)</li>
+    <li>3D로 꼭 보여 주고 싶은 동작 한 가지</li>
+    <li>손님이 주로 쓰는 기기, 휴대폰인지 컴퓨터인지</li></ul><button class="copybtn" type="button" data-of="#list">목록 복사하기</button></div>
+</section>
+
+<section class="sec end">
+  <dl class="qa">
+    <div><dt>3D를 넣으면 느려지지 않나요?</dt><dd>아무 준비 없이 넣으면 느려집니다. 위의 기록처럼 그림을 먼저 보여 주고, 화면 밖으로 나간 장면은 그리기를 멈추게 합니다. 이 글의 상자도 단추를 누르기 전에는 내려받지 않습니다.</dd></div>
+    <div><dt>휴대폰에서도 되나요?</dt><dd>됩니다. 다만 작은 화면에서는 빛과 그림자를 줄인 장면을 따로 만들고, 화면을 넘기는 손짓과 물건을 돌리는 손짓이 부딪치지 않게 나눠야 합니다.</dd></div>
+    <div><dt>나중에 직접 바꿀 수 있나요?</dt><dd>색, 치수, 글자처럼 숫자로 정한 부분은 표를 고쳐 바꿀 수 있습니다. 모양이 다른 제품을 더하려면 모델을 새로 만들어야 합니다.</dd></div>
+    <div><dt>데모의 3D를 그대로 쓸 수 있나요?</dt><dd>방식은 같아도 모델은 가게의 물건으로 새로 만듭니다. 데모의 건물과 상자, 손톱은 화면을 보여 주려고 직접 만든 것입니다.</dd></div>
+  </dl>
+</section>
+
+<section class="next"><picture><source media="(max-aspect-ratio:1/1)" srcset="media/hero-m.webp"><img src="media/building-night.webp" alt="" width="2200" height="1000" loading="lazy"></picture>
+  <div class="in"><h2>불 켜진 층을<br>하나 골라 보세요</h2><div class="go"><a class="btn" href="../../">3D 건물로 가기</a><a href="../../#ask">3D로 보여 주고 싶은 것 보내기</a></div>
+  <div class="also"><span>3D와 그림을 나눠 쓴 화면</span><a href="../nail/">손가락마다 고르는 네일샵</a><a href="../manufacturing/">치수대로 접히는 상자</a></div>
+  <div class="foot"><a href="../../">웹마카세</a><a href="../">업종별 홈페이지 예시</a><span>건물 안의 가게는 모두 가상의 브랜드입니다.</span></div></div>
+</section>
+</main>
+<script type="module" src="../case.js"></script>
+<script type="module" src="page.js"></script>
+</body>
+</html>

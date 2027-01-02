@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>직접 나눠 보기, 받아적음</title>
+<meta name="description" content="회의 메모를 붙여 넣으면 결정과 할 일과 질문으로 나눠 드립니다. 글은 브라우저 밖으로 나가지 않습니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eceffc">
+<meta property="og:type" content="website"><meta property="og:site_name" content="받아적음"><meta property="og:title" content="직접 나눠 보기, 받아적음"><meta property="og:description" content="회의 메모를 붙여 넣으면 결정과 할 일과 질문으로 나눠 드립니다. 글은 브라우저 밖으로 나가지 않습니다."><meta property="og:image" content="https://huichan1209.github.io/saas-voice/media/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script src="../vt.js"></script>
+<link rel="preload" as="image" href="../media/meeting.webp" media="(min-aspect-ratio:4/5)" fetchpriority="high"><link rel="preload" as="image" href="../media/meeting-m.webp" media="(max-aspect-ratio:4/5)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/gasoek.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="../fonts/suit.woff2" crossorigin>
+<link rel="stylesheet" href="../shell.css"><link rel="stylesheet" href="../inner.css"><link rel="stylesheet" href="../meeting.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 6c5-5 9 4 14 0s9-3 14 0v20c-5-4-9 3-14 0s-9 4-14 0z' fill='%231c36dc'/%3E%3Cpath d='M8 13h16M8 19h10' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://huichan1209.github.io/saas-voice/meeting/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="k-m" >
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top" id="top">
+  <a class="brand" href="../">받아적음</a>
+  <nav id="nav" aria-label="주요 메뉴"><a href="../#play">샘플 회의</a><a href="../meeting/" aria-current="page">직접 나눠 보기</a><a href="../price/">요금</a></nav>
+  <button class="calm" id="calm" type="button" aria-pressed="false">움직임 멈추기</button><button class="menu-b" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
+</header>
+<main id="main">
+<section class="mk"><div class="silk" id="silk" data-hero><picture><source media="(max-aspect-ratio:4/5)" srcset="../media/meeting-m.webp"><img src="../media/meeting.webp" alt="흰 비단 위에 회의 메모가 파란 글자로 찍혀 있다" width="1920" height="1200" fetchpriority="high"></picture></div>
+<form id="form" novalidate><h1>메모를 <br>펼쳐 놓으세요</h1><p class="tip"><label for="memo">한 줄에 한마디씩. 적는 대로 비단에 찍힙니다.</label></p><textarea id="memo" spellcheck="false" maxlength="1200" aria-describedby="memoE"></textarea><p class="err" id="memoE" role="alert"></p><div class="bar"><button class="btn" type="submit">나누기</button><button class="line clear" type="button">비우기</button><button class="line sample" type="button">예시 넣기</button></div></form></section>
+<section class="res" id="result" hidden><div class="rh"><h2 id="resT" tabindex="-1">이렇게 나눴습니다</h2><p>말끝을 보고 정해 둔 규칙으로 나눕니다. 틀린 줄은 옆에서 바로 옮겨 주세요. 적은 글은 이 브라우저에만 머뭅니다.</p></div><div id="cols"></div><div class="rf"><button class="btn" id="copy" type="button">정리한 글 복사</button><button class="line" id="down" type="button">파일로 저장</button></div></section>
+<section class="full" id="full"><div class="rh"><h2>샘플 회의 전문</h2><p>팝업 준비 회의, 32분. 화면을 위해 미리 써 둔 대화입니다.</p></div>
+<div class="fb"><div class="seg" role="group" aria-label="갈래 고르기"><button type="button" data-k="all" aria-pressed="true">전체</button><button type="button" data-k="d" aria-pressed="false">결정</button><button type="button" data-k="t" aria-pressed="false">할 일</button><button type="button" data-k="q" aria-pressed="false">질문</button></div><label><span class="sr">말한 사람</span><select id="who"></select></label><input id="find" type="search" placeholder="낱말로 찾기" aria-label="낱말로 찾기"><p class="cnt" aria-live="polite"></p></div><ol id="talk"></ol></section>
+<nav class="next2" aria-label="갈래 더 보기" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"><a class="n-d" href="../decision/" data-vt><picture data-pic><img src="../media/decision-m.webp" alt="" loading="lazy" width="1000" height="2000"></picture><span>결정</span></a><a class="n-t" href="../task/" data-vt><picture data-pic><img src="../media/task-m.webp" alt="" loading="lazy" width="1000" height="2000"></picture><span>할 일</span></a><a class="n-q" href="../question/" data-vt><picture data-pic><img src="../media/question-m.webp" alt="" loading="lazy" width="1000" height="2000"></picture><span>질문</span></a></nav>
+</main>
+<footer class="foot"></footer>
+<script type="module" src="../meeting.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+@font-face{font-family:"Case Display";src:url(media/display.woff2) format("woff2");font-display:swap;font-weight:400}
+@font-face{font-family:"Case Text";src:url(media/text.woff2) format("woff2");font-display:swap;font-weight:400}
+:root{--bg:#fcf4e5;--ink:#26320f;--on:#fdf3df;--world:#141c09;--btn:#fdf3df;--btn-ink:#26320f;--ginger:#b85a12}
+body{line-height:1.85;letter-spacing:-.02em}h1,h2,h3{letter-spacing:-.035em}
+h2{line-height:1.22}
+/* the round lens a vet looks through */
+.pet-clinic .win{clip-path:circle(calc(110vmax - min(var(--q),1)*(110vmax - 36vh)) at calc(50% + (1 - var(--q))*0px) 45%)}
+.win:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,22,6,.8),rgba(16,22,6,0) 46%),linear-gradient(90deg,rgba(16,22,6,.5),rgba(16,22,6,0) 50%);opacity:calc(1 - var(--p)*2)}
+.js .win img,.js .win video{transform:translateX(calc(var(--q)*-7vw)) scale(calc(1 + var(--q)*.12))}
+.copy h1{position:absolute;left:var(--pad);top:14.5svh}.copy h1 .a{font-size:clamp(22px,2.2vw,40px);margin-bottom:.35em}.copy h1 .b{font-size:clamp(56px,8.8vw,170px);line-height:1.1}
+.low{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(24px,5vh,54px);display:grid;grid-template-columns:minmax(0,32em) auto 1fr;gap:18px 40px;align-items:end}.low .note{max-width:21em;justify-self:end;margin-right:120px}
+.enter{inset:auto var(--pad) 10vh;display:grid;grid-template-columns:1fr 1fr;align-items:end;--btn:#26320f;--btn-ink:#fdf3df;gap:calc(60vh + 4vw)}.enter p{font:400 clamp(20px,2vw,34px)/1.5 "Case Display",serif;max-width:none}.enter .btn{justify-self:end;margin:0}
+
+.must{position:relative;min-height:100svh;overflow:hidden;display:grid;align-items:center}.must img{position:absolute;right:-24vw;top:0;width:auto;height:100%;max-width:none;-webkit-mask:linear-gradient(90deg,transparent 20%,#000 48%);mask:linear-gradient(90deg,transparent 20%,#000 48%);mix-blend-mode:multiply}
+.must .law{position:relative;width:min(33em,42vw);margin:9vh 0 9vh var(--pad)}.must p{margin-top:1.3em}.must p+p{margin-top:1em}
+
+.kg{margin-top:4vw}.kg .pin2{background:var(--bg)}.kg h2{position:absolute;left:var(--pad);top:10svh;z-index:6}
+.js .kg .fr{opacity:1;z-index:1}.js .kg .fr picture{position:absolute;right:0;top:50%;width:66vw;transform:translateY(-44%);clip-path:circle(calc(clamp(0,(var(--p) - var(--s))*9,1)*110%) at 26% 50%);background:var(--bg)}.kg .fr img{-webkit-mask:linear-gradient(90deg,transparent,#000 6%);mask:linear-gradient(90deg,transparent,#000 6%)}
+.kg .say{position:absolute;left:var(--pad);bottom:9svh;width:25vw;z-index:4}.kg h3{font-size:clamp(76px,10vw,190px);line-height:1;color:var(--ginger);letter-spacing:-.05em}.kg .say p{margin-top:.9em}
+html:not(.js) .kg h2,html:not(.js) .kg .say{position:static;width:auto;padding:20px var(--pad)}
+
+.fern{background:linear-gradient(180deg,#222d0c,#1b2509);color:var(--on);--ink:#fdf3df;--bg:#1b2509;padding-bottom:clamp(90px,10vw,170px);margin-top:4vw}.fern>figure:first-child img{-webkit-mask:linear-gradient(180deg,#000 82%,transparent);mask:linear-gradient(180deg,#000 82%,transparent)}
+.ft{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:40px 4.5vw;padding:clamp(20px,3vw,50px) var(--pad) 0;align-items:start}.ft h2{font-size:clamp(32px,3.9vw,68px)}.ft p{margin-top:.8em}
+.card{width:min(620px,54vw);margin:clamp(60px,6vw,110px) var(--pad) 0 auto;transform:rotate(-2.2deg)}.card img{border-radius:10px;box-shadow:0 40px 80px -30px #000}
+
+.talkform{position:relative;padding-top:clamp(60px,6vw,110px)}.talkform>div{display:grid;grid-template-columns:1fr 1fr;gap:20px 6vw;padding:0 var(--pad);margin-top:clamp(10px,2vw,40px);align-items:end}
+.honest{position:relative;margin-top:clamp(100px,11vw,200px);min-height:108svh;overflow:hidden;color:var(--on);display:grid;align-items:end;background:#0f1606}.honest img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.honest:after{content:"";position:absolute;inset:0;background:linear-gradient(20deg,rgba(10,15,3,.9),rgba(10,15,3,0) 62%)}.honest>div{position:relative;z-index:2;padding:0 var(--pad) 9vh;max-width:min(54em,64vw)}.honest p{margin-top:1.2em;max-width:34em}
+
+.words{text-align:center;padding-bottom:clamp(40px,5vw,90px)}.words h2{font-size:clamp(24px,2.2vw,38px)}.words ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em 2.6vw;margin:clamp(20px,2.4vw,44px) 0}.words li{font:400 clamp(44px,7.4vw,136px)/1.25 "Case Display",serif;letter-spacing:-.04em;color:#8b8767}.words s{text-decoration-thickness:.07em;text-decoration-color:var(--ginger)}.words p{max-width:37em;margin:0 auto}
+.first{display:grid;grid-template-columns:1fr 1.6fr;gap:50px 6vw}.first ol{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,4.4vw,80px) 4vw}.first p{margin-top:.5em}
+.end{background:#f3e6cb;--bg:#f3e6cb;display:grid;grid-template-columns:1fr 1fr;gap:clamp(70px,7vw,130px) 8vw}.end h2{font-size:clamp(28px,3vw,52px)}.end .diff p,.noneed p{margin-top:1em}.prep ul{margin-top:28px}
+.next:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,18,3,.86),rgba(12,18,3,.1) 62%)}
+@media (max-width:899px){
+ .copy h1{top:16svh;right:var(--pad)}.copy h1 .b{font-size:clamp(48px,14.6vw,112px)}.low{grid-template-columns:1fr;gap:15px}.low .btn{justify-self:start}.low .note{justify-self:start;max-width:none;margin:0}
+ .win:after{background:linear-gradient(0deg,rgba(16,22,6,.92) 14%,rgba(16,22,6,0) 56%),linear-gradient(180deg,rgba(16,22,6,.55),rgba(16,22,6,0) 40%);opacity:calc(1 - var(--p)*2)}
+ .pet-clinic .win{clip-path:circle(calc(110vmax - var(--q)*(110vmax - 43vw)) at 50% 40%)}.js .win img,.js .win video{transform:none}.enter{grid-template-columns:1fr;gap:14px;bottom:9vh}.enter .btn{justify-self:start}
+ .must{display:block}.must img{position:static;width:112vw;height:auto;margin-left:-4vw;-webkit-mask:linear-gradient(0deg,transparent,#000 22%);mask:linear-gradient(0deg,transparent,#000 22%)}.must .law{width:auto;margin:0 var(--pad) 90px}
+ .kg h2{top:8svh}.js .kg .fr picture{right:auto;left:50%;top:47%;width:78vw;transform:translate(-50%,-50%);clip-path:circle(calc(clamp(0,(var(--p) - var(--s))*9,1)*50%) at 50% 50%)}.kg .say{width:auto;right:var(--pad);bottom:78px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end}.kg .say p{margin:0;font-size:16px;line-height:1.6}.kg h3{font-size:62px}
+ .fern>figure:first-child{overflow:hidden}.ft,.talkform>div,.first,.first ol,.end{grid-template-columns:1fr}.card{width:auto;margin:60px var(--pad) 0}
+ .talkform figure{overflow:hidden}.honest>div{max-width:none}.honest img{object-position:62% 50%}.honest:after{background:linear-gradient(0deg,rgba(10,15,3,.94) 20%,rgba(10,15,3,0) 72%)}
+}
+@media (min-width:900px){.kg .fr img{-webkit-mask:linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(90deg,transparent,#000 5%);-webkit-mask-composite:source-in;mask:linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(90deg,transparent,#000 5%);mask-composite:intersect}}
+/* the list reads as one sentence, like the booking form of the demo */
+.said{background:#f3e6cb;padding-bottom:clamp(30px,3vw,50px)}.said h2{font:400 17px/1.6 "Case Text",sans-serif;letter-spacing:-.02em}.said ul{border:0;margin-top:16px;max-width:24em;font:400 clamp(28px,3.7vw,66px)/1.55 "Case Display",serif;letter-spacing:-.035em}.said li{display:inline;border:0;padding:0;line-height:inherit}.said li:after{content:", "}.said li:last-child:after{content:"."}.said u{text-decoration:none;color:var(--ginger);box-shadow:inset 0 -.09em var(--ginger)}
+.end .qa{grid-column:1/-1;columns:2;column-gap:8vw}.end .qa dt{break-after:avoid;margin-top:0}.end .qa dd{break-before:avoid;margin-bottom:1.9em}
+.fern picture,.talkform picture{display:block}
+@media (max-width:899px){.fern>figure:first-child img,.talkform figure img{width:100%;margin:0;max-width:100%}.end .qa{columns:1}}
+.end .qa{columns:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:40px 4.5vw}.end .qa div{margin:0}.end .qa dd{margin-bottom:0}@media (max-width:899px){.end .qa{display:block}.end .qa div+div{margin-top:1.9em}}
+@media (max-width:899px){.kg .fr img{-webkit-mask:none;mask:none}}

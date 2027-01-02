@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>견적, 해뜰이사</title>
+<meta name="description" content="짐과 날짜, 층수를 고르면 트럭 크기와 예시 금액이 바로 나옵니다. 손 없는 날은 달력에 노란 달로 표시됩니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a94cf">
+<meta property="og:type" content="website"><meta property="og:site_name" content="해뜰이사"><meta property="og:title" content="견적, 해뜰이사"><meta property="og:description" content="짐과 날짜, 층수를 고르면 트럭 크기와 예시 금액이 바로 나옵니다. 손 없는 날은 달력에 노란 달로 표시됩니다."><meta property="og:image" content="https://huichan1209.github.io/service-move/media/og.jpg">
+<link rel="preload" as="image" href="../media/sky-gold.webp" fetchpriority="high">
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../quote.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;500&family=Dongle:wght@300;400&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;500&family=Dongle:wght@300;400&display=swap"></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b8fd4'/%3E%3Ccircle cx='13' cy='16' r='7' fill='%23ffe2a8'/%3E%3Cpath d='M24.500 7v18' stroke='%23fff6e4' stroke-width='3.500'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"lenis":"../../vendor/lenis/lenis.min.mjs"}}</script>
+<script>document.documentElement.classList.add('js')</script>
+<meta property="og:url" content="https://huichan1209.github.io/service-move/quote/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top" id="top" data-tone="light">
+  <a class="brand" href="../" aria-label="해뜰이사 처음으로">해뜰이사</a>
+  <nav aria-label="주요 메뉴"><a class="x" href="../#moves">이사 종류</a><a href="../day/">이사하는 날</a><a href="../quote/" aria-current="page">견적</a></nav>
+  <button class="calm" id="calm" type="button" aria-pressed="false">움직임 멈추기</button>
+</header>
+<main id="main">
+<form id="form" novalidate>
+<section class="qh" data-tone="light"><img class="sky" src="../media/sky-gold.webp" alt="" width="1920" height="1200" fetchpriority="high"><h1 class="h">언제, 어디로 <br>옮길까요</h1><div class="car"><img id="car" src="../media/mv/studio.webp" alt="" width="1500" height="1125"></div></section>
+<div class="cols"><div class="ask">
+ <fieldset data-tone="dark"><legend class="hs">무엇을</legend><div class="sets" id="sets"></div><p id="lst"></p><p><a class="ln" href="../#load">짐을 하나씩 고르기</a></p><div class="ways" id="ways" role="group" aria-label="포장 방식"></div>
+  <div id="keep" hidden><label for="months">맡기는 기간</label><select id="months" name="months"><option value="1">1달</option><option value="2">2달</option><option value="3">3달</option><option value="4">4달</option><option value="5">5달</option><option value="6">6달</option></select></div></fieldset>
+ <fieldset data-tone="dark"><legend class="hs">어디서 어디로</legend><div class="two"><div><h3>나가는 집</h3><label for="a0">주소</label><input id="a0" name="a0" autocomplete="off" placeholder="서울 성동구 왕십리로"><p class="err" id="a0e" hidden>동 이름까지 적어 주세요.</p><label for="f0">층</label><select id="f0"><option value="1">1층</option><option value="2">2층</option><option value="3">3층</option><option value="4" selected>4층</option><option value="5">5층</option><option value="6">6층</option><option value="7">7층</option><option value="8">8층</option><option value="9">9층</option><option value="10">10층</option><option value="11">11층</option><option value="12">12층</option><option value="13">13층</option><option value="14">14층</option><option value="15">15층</option><option value="16">16층</option><option value="17">17층</option><option value="18">18층</option><option value="19">19층</option><option value="20">20층</option><option value="21">21층</option><option value="22">22층</option><option value="23">23층</option><option value="24">24층</option><option value="25">25층</option></select><label class="ck"><input type="checkbox" id="l0" checked> 짐을 실을 승강기가 있어요</label></div><div><h3>들어가는 집</h3><label for="a1">주소</label><input id="a1" name="a1" autocomplete="off" placeholder="경기 하남시 미사대로"><p class="err" id="a1e" hidden>동 이름까지 적어 주세요.</p><label for="f1">층</label><select id="f1"><option value="1">1층</option><option value="2">2층</option><option value="3">3층</option><option value="4">4층</option><option value="5">5층</option><option value="6">6층</option><option value="7">7층</option><option value="8">8층</option><option value="9" selected>9층</option><option value="10">10층</option><option value="11">11층</option><option value="12">12층</option><option value="13">13층</option><option value="14">14층</option><option value="15">15층</option><option value="16">16층</option><option value="17">17층</option><option value="18">18층</option><option value="19">19층</option><option value="20">20층</option><option value="21">21층</option><option value="22">22층</option><option value="23">23층</option><option value="24">24층</option><option value="25">25층</option></select><label class="ck"><input type="checkbox" id="l1" checked> 짐을 실을 승강기가 있어요</label></div></div>
+  <label for="km">두 집 사이 거리 <output class="num" id="kmo" for="km">10km</output></label><div class="trip" id="trip"><img id="fly" src="../media/mv/studio.webp" alt="" width="1500" height="1125"><input type="range" id="km" min="1" max="400" step="1" value="10"></div></fieldset>
+ <fieldset class="night" data-tone="mix"><legend class="hs">언제</legend><p>노란 달이 손 없는 날입니다.</p><div class="cal" id="cal"></div><p class="err" id="de" hidden>날짜를 골라 주세요.</p></fieldset>
+ <fieldset data-tone="dark"><legend class="hs">연락처</legend><div class="two"><div><label for="nm">이름</label><input id="nm" autocomplete="name"><p class="err" id="nme" hidden>이름을 적어 주세요.</p></div><div><label for="ph">전화번호</label><input id="ph" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"><p class="err" id="phe" hidden>숫자 10자리나 11자리로 적어 주세요.</p></div></div></fieldset>
+</div>
+<aside class="bill" aria-label="예상 금액"><p class="tk"><b id="tk"></b> <span id="vol" class="num"></span></p><dl id="rows"></dl><figure class="tr" aria-hidden="true"><img id="lorry" src="../media/run/truck-studio.webp" alt="" width="1300" height="988"></figure><p class="tot num" id="tot" aria-live="polite"></p><p class="sm">예시 금액입니다. 실제 금액은 방문해서 짐을 본 뒤 정합니다.</p><button class="btn hot" type="submit">방문 견적 신청</button></aside></div>
+</form>
+<section class="done" id="done" hidden tabindex="-1" data-tone="light"><img class="sky" src="../media/sky-evening.webp" alt="" loading="lazy" width="1920" height="1200"><div class="car"><img id="car2" src="../media/mv/studio.webp" alt="" width="1500" height="1125"></div><div class="tx"><h2 class="h" id="dh"></h2><p id="dp"></p><p>이 화면은 데모라서 적으신 내용은 어디에도 보내지 않았습니다.</p><button class="btn" type="button" id="again">다시 고치기</button></div></section>
+</main>
+<footer class="foot" data-tone="light"><div><a class="brand" href="../">해뜰이사</a><p>전화 <a href="tel:020000000">02-000-0000</a><br>평일 9시부터 18시, 토요일 13시까지</p><p>가상의 브랜드로 제작한 콘셉트 데모입니다.<br><a href="../../homepage/home-service/">이 화면을 만든 이야기</a><br><a href="../../">포트폴리오로 돌아가기</a></p></div></footer>
+<script type="module" src="../quote.js"></script>
+</body>
+</html>

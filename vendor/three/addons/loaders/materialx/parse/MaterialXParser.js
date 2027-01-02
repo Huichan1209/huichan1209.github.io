@@ -1,0 +1,1 @@
+function a(t,r,n,o=""){const e=r(t,o);e.nodePath&&n(e);for(const i of t.children){const c=a(i,r,n,e.nodePath);e.add(c)}return e}function l(t,r,n){const o=new DOMParser().parseFromString(t,"application/xml").documentElement;return a(o,r,n)}export{a as parseMaterialXNodeTree,l as parseMaterialXText};

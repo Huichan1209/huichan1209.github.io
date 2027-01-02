@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>자리 예약 | 밤의 정원</title>
+<meta name="description" content="가게를 내려다보며 촛불이 켜진 자리를 고릅니다. 바, 벽 쪽, 가운데, 안쪽 방까지 서른 자리.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:site_name" content="밤의 정원"><meta property="og:title" content="자리 예약 | 밤의 정원"><meta property="og:description" content="가게를 내려다보며 촛불이 켜진 자리를 고릅니다. 바, 벽 쪽, 가운데, 안쪽 방까지 서른 자리."><meta property="og:image" content="https://huichan1209.github.io/bar/media/og-reserve.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#07130f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230a1a14'/%3E%3Cpath d='M16 6c5 6 6 9 6 12a6 6 0 0 1-12 0c0-3 1-6 6-12z' fill='%23e8a758'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../media/room-high.webp" media="(min-width:760px) and (min-aspect-ratio:1)" fetchpriority="high">
+<link rel="preload" as="image" href="../media/room-high-p.webp" media="(max-width:759px),(max-aspect-ratio:1)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Diphylleia&family=Viaoda+Libre&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../style.css?9"><link rel="stylesheet" href="../inner.css?9">
+<script>document.documentElement.classList.add('js',matchMedia('(prefers-reduced-motion:reduce)').matches?'still':'move')</script>
+<script src="../iris.js?9"></script>
+<script type="importmap">{"imports":{"gsap":"../../vendor/gsap/index.js","gsap/":"../../vendor/gsap/","lenis":"../../vendor/lenis/lenis.min.mjs"}}</script>
+<meta property="og:url" content="https://huichan1209.github.io/bar/reserve/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="inner reserve-page">
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="nav" id="nav">
+  <a class="nav-brand" href="../" aria-label="밤의 정원, 처음으로"><b>밤의 정원</b><i lang="en">Night Garden</i></a>
+  <nav aria-label="주요 메뉴">
+    <a href="../menu/#cocktails">칵테일</a><a href="../grill/striploin/">그릴</a><a href="../#room">공간</a><a href="../menu/">메뉴</a>
+  </nav>
+  <a class="nav-book" href="../reserve/" aria-current="page">예약</a>
+</header>
+<main id="main">
+<h1 class="re-h"><i lang="en">Save <br>a light</i><span>촛불이 켜진 자리가 <br>비어 있습니다</span></h1>
+<form class="re-form" id="bookForm" novalidate>
+  <div class="re-bar">
+    <fieldset class="f-day"><legend>날짜</legend><div class="days" id="days"></div></fieldset>
+    <fieldset class="f-time"><legend>시간</legend><div class="times" id="times"></div></fieldset>
+    <fieldset class="f-num"><legend>인원</legend><div class="step"><button type="button" id="less" aria-label="한 명 줄이기">&minus;</button><output id="num" aria-live="polite">두 명</output><button type="button" id="more" aria-label="한 명 늘리기">+</button></div></fieldset>
+    <p class="floor-msg" id="floorMsg" role="status"></p>
+  </div>
+  <noscript><style>.re-bar,.ask,.room .seat,.floor-msg{display:none!important}</style><p class="nojs">지금은 화면에서 자리를 고를 수 없습니다. <span class="nb">02-000-0000</span>으로 전화해 주세요. 오후 3시부터 받습니다.</p></noscript>
+  <div class="room-wrap"><div class="room" id="floor" role="group" aria-label="좌석 고르기">
+    <picture><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/room-high-p.webp"><img class="base" src="../media/room-high.webp" alt="불을 낮춘 가게를 위에서 내려다본 모습. 안쪽에 바, 벽을 따라 두 사람 자리, 가운데 네 사람 자리, 커튼 안쪽에 여섯 사람 방이 있다" fetchpriority="high"></picture>
+    <picture class="lit" data-for="z-bar0" style="--ax:2.812%;--ay:0%;--aw:69%;--ah:96.548%;--bx:12.667%;--by:4.264%;--bw:70.778%;--bh:44.57%;--dl:-0.00s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-0-p.webp"><img src="../media/lit-0.webp" alt=""></picture>
+    <picture class="lit" data-for="z-bar1" style="--ax:2.812%;--ay:2.143%;--aw:69%;--ah:94.405%;--bx:16.556%;--by:4.264%;--bw:66.889%;--bh:44.57%;--dl:-0.73s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-1-p.webp"><img src="../media/lit-1.webp" alt=""></picture>
+    <picture class="lit" data-for="z-bar2" style="--ax:2.812%;--ay:2.143%;--aw:69%;--ah:94.405%;--bx:16.556%;--by:4.264%;--bw:66.889%;--bh:44.57%;--dl:-1.46s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-2-p.webp"><img src="../media/lit-2.webp" alt=""></picture>
+    <picture class="lit" data-for="z-bar3" style="--ax:2.812%;--ay:1.19%;--aw:72.188%;--ah:95.357%;--bx:16.556%;--by:4.264%;--bw:70.778%;--bh:44.57%;--dl:-2.19s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-3-p.webp"><img src="../media/lit-3.webp" alt=""></picture>
+    <picture class="lit" data-for="z-wall0" style="--ax:0%;--ay:2.143%;--aw:71.812%;--ah:94.405%;--bx:4%;--by:4.264%;--bw:79.444%;--bh:44.57%;--dl:-2.92s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-4-p.webp"><img src="../media/lit-4.webp" alt=""></picture>
+    <picture class="lit" data-for="z-wall1" style="--ax:0%;--ay:2.143%;--aw:71.812%;--ah:94.524%;--bx:1.778%;--by:4.264%;--bw:81.667%;--bh:53.58%;--dl:-3.65s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-5-p.webp"><img src="../media/lit-5.webp" alt=""></picture>
+    <picture class="lit" data-for="z-wall2" style="--ax:0%;--ay:2.143%;--aw:71.812%;--ah:95%;--bx:16.556%;--by:4.264%;--bw:79.333%;--bh:44.57%;--dl:-0.38s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-6-p.webp"><img src="../media/lit-6.webp" alt=""></picture>
+    <picture class="lit" data-for="z-wall3" style="--ax:0%;--ay:2.143%;--aw:71.812%;--ah:97.857%;--bx:16.556%;--by:4.264%;--bw:81.667%;--bh:51.006%;--dl:-1.11s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-7-p.webp"><img src="../media/lit-7.webp" alt=""></picture>
+    <picture class="lit" data-for="z-mid0" style="--ax:2.812%;--ay:2.143%;--aw:69%;--ah:94.405%;--bx:16.556%;--by:4.264%;--bw:66.889%;--bh:44.65%;--dl:-1.84s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-8-p.webp"><img src="../media/lit-8.webp" alt=""></picture>
+    <picture class="lit" data-for="z-mid1" style="--ax:2.812%;--ay:2.143%;--aw:69%;--ah:94.405%;--bx:16.556%;--by:4.264%;--bw:66.889%;--bh:53.741%;--dl:-2.57s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-9-p.webp"><img src="../media/lit-9.webp" alt=""></picture>
+    <picture class="lit" data-for="z-room0" style="--ax:2.812%;--ay:2.143%;--aw:97.188%;--ah:94.405%;--bx:16.556%;--by:4.264%;--bw:66.889%;--bh:74.819%;--dl:-3.30s"><source media="(max-width:759px),(max-aspect-ratio:1)" srcset="../media/lit-10-p.webp"><img src="../media/lit-10.webp" alt=""></picture>
+    <button type="button" class="seat" data-id="z-bar0" aria-pressed="false" style="--ax:27.47%;--ay:35.42%;--bx:25.35%;--by:23.02%"><i></i></button>
+    <button type="button" class="seat" data-id="z-bar1" aria-pressed="false" style="--ax:39.17%;--ay:35.42%;--bx:41.78%;--by:23.02%"><i></i></button>
+    <button type="button" class="seat" data-id="z-bar2" aria-pressed="false" style="--ax:50.88%;--ay:35.42%;--bx:58.22%;--by:23.02%"><i></i></button>
+    <button type="button" class="seat" data-id="z-bar3" aria-pressed="false" style="--ax:62.58%;--ay:35.42%;--bx:74.65%;--by:23.02%"><i></i></button>
+    <button type="button" class="seat" data-id="z-wall0" aria-pressed="false" style="--ax:10.95%;--ay:46.70%;--bx:20.48%;--by:36.67%"><i></i></button>
+    <button type="button" class="seat" data-id="z-wall1" aria-pressed="false" style="--ax:9.04%;--ay:58.46%;--bx:19.00%;--by:47.07%"><i></i></button>
+    <button type="button" class="seat" data-id="z-wall2" aria-pressed="false" style="--ax:6.94%;--ay:71.43%;--bx:79.52%;--by:36.67%"><i></i></button>
+    <button type="button" class="seat" data-id="z-wall3" aria-pressed="false" style="--ax:4.61%;--ay:85.81%;--bx:81.00%;--by:47.07%"><i></i></button>
+    <button type="button" class="seat" data-id="z-mid0" aria-pressed="false" style="--ax:30.15%;--ay:68.96%;--bx:50.00%;--by:35.96%"><i></i></button>
+    <button type="button" class="seat" data-id="z-mid1" aria-pressed="false" style="--ax:53.02%;--ay:68.96%;--bx:50.00%;--by:49.74%"><i></i></button>
+    <button type="button" class="seat" data-id="z-room0" aria-pressed="false" style="--ax:84.99%;--ay:63.27%;--bx:50.00%;--by:70.34%"><i></i></button>
+    <p class="tip" id="tip" aria-hidden="true"></p>
+  </div></div>
+  <div class="card ask" id="ask">
+    <p class="picked" id="picked">마음에 드는 촛불을 골라 주세요</p>
+    <div class="first" id="first"><fieldset><legend>자리에 앉으시면 바로 드릴 첫 잔</legend>
+      <label><input type="radio" name="drink" value="red-garden"><span><img src="../media/cup-ruby.webp" alt=""><b>붉은 정원</b></span></label><label><input type="radio" name="drink" value="honey-highball"><span><img src="../media/cup-amber.webp" alt=""><b>벌꿀 하이볼</b></span></label><label><input type="radio" name="drink" value="rose-margarita"><span><img src="../media/cup-rose.webp" alt=""><b>장미 마가리타</b></span></label><label><input type="radio" name="drink" value="forest-martini"><span><img src="../media/cup-herb.webp" alt=""><b>숲속 마티니</b></span></label><label class="later"><input type="radio" name="drink" value="" checked><span><b>와서 고를게요</b></span></label></fieldset>
+      <p class="dish" id="dish" hidden></p></div>
+    <div class="fields">
+      <label><input id="fName" autocomplete="name" maxlength="20" placeholder="이름" aria-label="이름"><span>님 이름으로</span></label>
+      <label><input id="fTel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" maxlength="13" aria-label="연락처"><span>여기로 알려 드립니다</span></label>
+      <button class="cta solid" type="submit"><span>예약하기</span></button>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+  </div>
+  <div class="card done" id="done" tabindex="-1" hidden>
+    <p class="done-en" lang="en">See you soon</p>
+    <p class="done-t" id="doneT"></p>
+    <p id="doneMore" hidden></p>
+    <p>데모 페이지라 실제로 예약되거나 전송된 내용은 없습니다.</p>
+    <button type="button" class="plain" id="again">다른 자리 보기</button>
+  </div>
+</form>
+<section class="notes"><dl><div><dt>늦으시면</dt><dd>촛불은 20분 동안 켜 둡니다. 그 뒤에는 기다리는 분께 드립니다.</dd></div><div><dt>바꾸거나 취소할 때</dt><dd>당일 오후 4시까지 전화로 알려 주세요. 따로 받는 돈은 없습니다.</dd></div><div><dt>일곱 분부터</dt><dd>안쪽 방과 가운데 자리를 이어 드립니다. <span class="nb">02-000-0000</span>으로 전화해 주세요.</dd></div></dl></section>
+</main>
+<footer class="foot">
+  <img class="foot-bg" src="../media/garden.webp" loading="lazy" alt="" aria-hidden="true">
+  <p class="foot-brand" aria-hidden="true"><span>밤의</span><span>정원</span></p>
+  <p class="foot-latin" lang="en">Night Garden</p>
+  <dl>
+    <div><dt>여는 시간</dt><dd>화요일부터 일요일<br>저녁 6시 – 새벽 1시</dd></div>
+    <div><dt>주방 마감</dt><dd>밤 11시 30분<br>월요일은 쉽니다</dd></div>
+    <div><dt>오시는 길</dt><dd>서울시 밤정원길 12, 지하 1층<br>건물 뒤편 초록 문</dd></div>
+    <div><dt>전화</dt><dd><a href="tel:02-000-0000">02-000-0000</a><br>오후 3시부터 받습니다</dd></div>
+  </dl>
+  <p class="legal">지나친 음주는 건강에 해롭습니다. 만 19세 미만에게는 주류를 팔지 않습니다.<br>가상의 브랜드로 제작한 콘셉트 데모입니다. <a href="../../homepage/restaurant/">이 화면을 만든 이야기</a> <a href="../../">포트폴리오로 돌아가기</a></p>
+</footer>
+<div class="grain" aria-hidden="true"></div>
+<script type="module" src="../inner.js?9"></script>
+</body>
+</html>

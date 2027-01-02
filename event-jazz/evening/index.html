@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>내 저녁 짜기 | 밤여울재즈</title>
+<meta name="description" content="듣고 싶은 무대를 고르면 겹치는 시간과 걷는 시간을 계산해 하룻밤 시간표를 만들어 드립니다.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5f63b8">
+<meta property="og:type" content="website"><meta property="og:site_name" content="밤여울재즈"><meta property="og:title" content="내 저녁 짜기 | 밤여울재즈"><meta property="og:description" content="듣고 싶은 무대를 고르면 겹치는 시간과 걷는 시간을 계산해 하룻밤 시간표를 만들어 드립니다."><meta property="og:image" content="https://huichan1209.github.io/event-jazz/media/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script src="../vt.js"></script>
+<link rel="preload" as="image" href="../media/calm.avif" media="(min-aspect-ratio:4/5)" fetchpriority="high"><link rel="preload" as="image" href="../media/calm-m.avif" media="(max-aspect-ratio:4/5)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/kirang-0.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="../fonts/pret.woff2" crossorigin>
+<link rel="stylesheet" href="../shell.css"><link rel="stylesheet" href="../inner.css"><link rel="stylesheet" href="../evening.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235a4f9e'/%3E%3Cpath d='M21 5v14a7 7 0 0 1-14 0v-3' fill='none' stroke='%23ffc477' stroke-width='4.5' stroke-linecap='round'/%3E%3Cellipse cx='7.5' cy='14' rx='5.5' ry='2.6' fill='%23ffc477'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://huichan1209.github.io/event-jazz/evening/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-page="evening">
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top">
+  <a class="brand" href="../">밤여울재즈</a>
+  <nav aria-label="주요 메뉴"><a href="../first/">첫째 밤</a><a href="../second/">둘째 밤</a><a href="../evening/" aria-current="page">내 저녁<span class="n"></span></a><a href="../river/">오시는 길</a><a href="../ticket/">예매</a><button class="calm-m" type="button" aria-pressed="false">움직임 멈추기</button></nav>
+  <button class="calm-b" type="button" aria-pressed="false">움직임 멈추기</button><button class="menu-b" type="button" aria-expanded="false">메뉴</button>
+</header>
+<main id="main">
+<section class="ev" aria-labelledby="h"><div class="evbg" data-hero><picture><source media="(max-aspect-ratio:4/5)" srcset="../media/calm-m.avif"><img src="../media/calm.avif" alt="" width="2000" height="1250" fetchpriority="high"></picture></div>
+  <div class="eh"><h1 id="h">내 저녁</h1><div class="nt" role="group" aria-label="밤 고르기"><button type="button" data-n="fri" aria-pressed="true">첫째 밤 <span>금</span></button><button type="button" data-n="sat" aria-pressed="false">둘째 밤 <span>토</span></button></div></div>
+  <p class="est" aria-live="polite"></p>
+  <div class="board" id="board"><div class="hours" aria-hidden="true"></div><div class="lns"></div><canvas class="path" aria-hidden="true"></canvas></div>
+</section>
+<section class="eo" aria-labelledby="o"><div class="el"><h2 id="o">이렇게 움직이면 됩니다</h2><div class="empty"><p>위에서 듣고 싶은 무대를 누르세요. 처음이라면 저희가 고른 저녁으로 시작해도 좋습니다.</p><button class="btn sug" type="button">추천 저녁 넣기</button></div><ol class="steps"></ol>
+  <div class="ea"><a class="btn tick" href="../ticket/">이 밤 예매하기</a><button class="ln clr" type="button">모두 비우기</button></div></div>
+  <div class="post"><canvas width="1080" height="1620" role="img" aria-label="내 저녁 포스터"></canvas><button class="btn quiet save" type="button">포스터로 저장</button></div></section>
+</main>
+<footer class="foot">
+  <div class="bg"><picture><source media="(max-aspect-ratio:4/5)" srcset="../media/end-m.avif"><img src="../media/end.avif" alt="" width="1920" height="1200" loading="lazy" decoding="async"></picture></div>
+  <h2>마지막 곡이 끝나면 <br>강이 이어 부릅니다</h2>
+  <div class="cta"><a class="btn" href="../ticket/">예매하기</a><a class="btn quiet" href="../evening/">내 저녁 짜기</a></div>
+  <div class="cols"><p>2027년 6월 11일과 12일, 저녁 5시 30분에 문을 엽니다. <br>여울군 버들면 물가길 17, 밤여울 강변</p><ul><li><a href="../first/">첫째 밤</a></li><li><a href="../second/">둘째 밤</a></li><li><a href="../evening/">내 저녁</a></li><li><a href="../river/">오시는 길과 잘 곳</a></li></ul><p class="tiny">문의 <a href="tel:02-000-0000">02-000-0000</a><br>가상의 브랜드로 제작한 콘셉트 데모입니다.<br><a href="../../">포트폴리오로 돌아가기</a></p></div>
+</footer>
+<script type="module" src="../evening.js"></script>
+</body>
+</html>

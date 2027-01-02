@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>손톱달네일, 오늘 손톱은 유리빛</title>
+<meta name="description" content="한 번에 한 분만 모시는 네일 스튜디오 손톱달. 자석, 크롬, 시럽, 무광, 진주 다섯 가지 마감을 손가락마다 골라 예약하세요.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e9e8f0">
+<meta property="og:type" content="website"><meta property="og:site_name" content="손톱달네일"><meta property="og:title" content="손톱달네일, 오늘 손톱은 유리빛"><meta property="og:description" content="다섯 가지 마감을 손가락마다 골라 예약하세요."><meta property="og:image" content="https://huichan1209.github.io/beauty-nail/media/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbit&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M21 4a13 13 0 1 0 7 17A11 11 0 0 1 21 4z' fill='%237a0f2b'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"lenis":"../vendor/lenis/lenis.min.mjs"}}</script>
+<meta property="og:url" content="https://huichan1209.github.io/beauty-nail/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#book">예약으로 바로 가기</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="#stage">손톱달네일</a>
+  <nav aria-label="주요 메뉴"><a href="#finish">마감</a><a href="#sets">세트</a><a href="#book">예약</a></nav>
+  <button class="calm" id="calm" type="button" aria-pressed="false">움직임 멈추기</button>
+</header>
+
+<main>
+<section class="stage" id="stage" aria-label="손톱달네일과 다섯 가지 마감">
+  <span class="anchor" id="finish"></span>
+  <div class="pin">
+    <picture class="bud"><source media="(max-width:699px)" srcset="media/bud-m.webp"><img src="media/bud.webp" alt="무지갯빛이 도는 유리 연꽃" width="1600" height="1080" fetchpriority="high"></picture>
+    <div class="hero" data-hero><h1>손톱달</h1><p class="lead">오늘 손톱은 유리빛</p><a class="btn go" href="#book">예약하기</a></div>
+    <div class="flat flower-flat"><img src="media/f/s5-m.webp" alt="다섯 가지 마감의 네일 팁을 꽃잎처럼 둥글게 놓은 모습" loading="lazy" width="1000" height="1000"></div>
+    <article class="cap c1" data-cap="0"><h2 class="thin" style="--m:url(media/t/syrup.webp)"><span>시럽</span></h2><div><p>젤리처럼 비치는 색을<br>세 겹 얇게 올립니다.<br>끝으로 갈수록 깊어집니다.</p><p class="won">한 손가락 1,500원</p></div></article>
+    <article class="cap c2" data-cap="1"><h2 class="thin" style="--m:url(media/t/pearl.webp)"><span>진주</span></h2><div><p>고운 펄을 문질러 넣어<br>고개를 돌릴 때마다<br>다른 색이 지나갑니다.</p><p class="won">한 손가락 2,000원</p></div></article>
+    <article class="cap c3" data-cap="2"><h2 class="thin" style="--m:url(media/t/chrome.webp)"><span>크롬</span></h2><div><p>거울 가루를 손끝으로<br>밀어 넣습니다. 얼굴이<br>비칠 때까지 문지릅니다.</p><p class="won">한 손가락 3,000원</p></div></article>
+    <article class="cap c4" data-cap="3"><h2 class="thin" style="--m:url(media/t/matte.webp)"><span>무광</span></h2><div><p>마지막 한 겹으로<br>빛을 지웁니다. 같은 색도<br>천처럼 차분해집니다.</p><p class="won">한 손가락 1,000원</p></div></article>
+    <article class="cap c5" data-cap="4"><h2 class="thin" style="--m:url(media/t/magnet.webp)"><span>자석</span></h2><div><p>쇳가루가 든 젤입니다.<br>굳기 전에 자석을 대고<br>빛이 모일 자리를 정합니다.</p><p class="won">한 손가락 3,000원</p></div></article>
+    <article class="cap moon" data-moon><h2><span>자석을 대면</span><span>달이 뜹니다</span></h2><p class="m1">커서가 자석입니다. <br>빛의 자리를 옮겨 보세요.</p><p class="m2">화면을 문질러 <br>빛의 자리를 옮겨 보세요.</p></article>
+  </div>
+</section>
+
+<section class="sets" id="sets" aria-labelledby="setsT">
+  <div class="pin">
+    <h2 class="sr" id="setsT">손톱달이 짜 둔 네 가지 세트</h2>
+    <ol class="setlist">
+      <li data-set="fog"><img src="media/sets/fog-m.webp" alt="새벽안개 세트의 네일 팁 다섯 개" loading="lazy" width="900" height="1300"><button class="sname" type="button">새벽안개</button><div class="sinfo"><p class="sdesc"></p><p class="won"></p><a class="btn ghost" href="#book" data-load="fog">이 세트로 고르기</a></div></li>
+      <li data-set="wave"><img src="media/sets/wave-m.webp" alt="은물결 세트의 네일 팁 다섯 개" loading="lazy" width="900" height="1300"><button class="sname" type="button">은물결</button><div class="sinfo"><p class="sdesc"></p><p class="won"></p><a class="btn ghost" href="#book" data-load="wave">이 세트로 고르기</a></div></li>
+      <li data-set="night"><img src="media/sets/night-m.webp" alt="밤바다 세트의 네일 팁 다섯 개" loading="lazy" width="900" height="1300"><button class="sname" type="button">밤바다</button><div class="sinfo"><p class="sdesc"></p><p class="won"></p><a class="btn ghost" href="#book" data-load="night">이 세트로 고르기</a></div></li>
+      <li data-set="stone"><img src="media/sets/stone-m.webp" alt="조약돌 세트의 네일 팁 다섯 개" loading="lazy" width="900" height="1300"><button class="sname" type="button">조약돌</button><div class="sinfo"><p class="sdesc"></p><p class="won"></p><a class="btn ghost" href="#book" data-load="stone">이 세트로 고르기</a></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="care" id="care" aria-labelledby="careT">
+  <div class="cimg"><picture><source media="(max-width:900px)" srcset="media/care-m.webp"><img src="media/care.webp" alt="아무것도 바르지 않은 맑은 손톱과 뿌리 쪽에 떠오른 흰 반달" loading="lazy" width="1920" height="1200"></picture></div>
+  <div class="ctext"><h2 id="careT">맨손톱에도 <br>반달은 뜹니다</h2>
+  <p>아무것도 올리지 않는 날도 있습니다. 젤을 지우고, 결을 다듬고, 오일 한 방울을 문질러 보냅니다.</p>
+  <p class="won">손 케어 45분, 35,000원</p><a class="line" href="#when" data-care>케어만 예약하기</a></div>
+</section>
+
+<section class="book" id="book" aria-labelledby="bookT">
+  <div class="bhead"><h2 id="bookT">열 손가락을 <br>하나씩</h2><p id="bsay">색을 고르고 손톱을 누르세요. 길게 고민되면 세트에서 시작해도 됩니다.</p>
+    <div class="quick" id="quick" role="group" aria-label="세트로 한 번에 칠하기"></div></div>
+  <div class="hands" id="hands"></div>
+  <div class="tray"><div class="shades" id="shades" role="radiogroup" aria-label="바를 색"></div><div class="tools"><button type="button" class="line" id="fill">열 손가락 모두 이 색으로</button><button type="button" class="line" id="wipe">모두 지우기</button></div></div>
+</section>
+
+<section class="when" id="when" aria-labelledby="whenT">
+  <div class="moonbox" id="moonbox" aria-hidden="true"><canvas id="mooncv" width="640" height="640"></canvas></div>
+  <form id="form" novalidate>
+    <div class="wh"><h2 id="whenT">언제 올까요</h2><p id="phase" aria-live="polite"></p></div>
+    <div class="days" id="days" role="radiogroup" aria-label="날짜"></div>
+    <p class="fit" id="fit" aria-live="polite"></p>
+    <div class="slots" id="slots" role="radiogroup" aria-label="시작 시간"></div>
+    <div class="wb">
+      <div class="wl"><div class="ten" id="ten" aria-hidden="true"></div>
+        <ul class="bill" id="bill"></ul>
+        <label class="opt"><input type="checkbox" id="off"><i aria-hidden="true"></i><span>먼저 바른 젤도 지워 주세요 <small>25분, 10,000원</small></span></label></div>
+      <div class="wr"><p class="sum"><span id="mins"></span><strong id="total" aria-live="polite"></strong></p>
+        <label class="fld">이름<input id="nm" autocomplete="name" maxlength="20" placeholder="홍길동"></label>
+        <label class="fld">연락처<input id="ph" inputmode="tel" autocomplete="tel" maxlength="13" placeholder="010-0000-0000"></label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn wide" id="send" type="submit">시간을 골라 주세요</button>
+        <p class="tiny">데모 화면입니다. 입력한 내용은 어디에도 보내거나 저장하지 않습니다.</p></div>
+    </div>
+  </form>
+  <div class="done" id="done" hidden tabindex="-1"></div>
+</section>
+</main>
+
+<footer class="end" id="end">
+  <div class="epin">
+    <h2>밤 아홉 시에 <br>꽃을 닫습니다</h2>
+    <dl><div><dt>여는 시간</dt><dd>화요일부터 일요일 <br>오전 11시 ~ 밤 9시</dd></div><div><dt>오시는 길</dt><dd>서울시 초승길 8, 2층 <br>골목 안 유리문</dd></div><div><dt>전화</dt><dd><a href="tel:020000000">02-000-0000</a> <br>시술 중에는 문자가 빨라요</dd></div></dl>
+    <p class="demo">가상의 브랜드로 제작한 콘셉트 데모입니다.<br class="m"> <a href="../homepage/nail/">이 화면을 만든 이야기</a> <a href="../">포트폴리오로 돌아가기</a></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

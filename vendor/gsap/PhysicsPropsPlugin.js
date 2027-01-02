@@ -1,0 +1,8 @@
+/*!
+ * PhysicsPropsPlugin 3.15.1
+ * https://gsap.com
+ *
+ * @license Copyright 2008-2026, GreenSock. All rights reserved.
+ * Subject to the terms at https://gsap.com/standard-license
+ * @author: Jack Doyle, jack@greensock.com
+*/var p,a,y,g,d,S=function(){return p||typeof window<"u"&&(p=window.gsap)&&p.registerPlugin&&p},m=function(t){return Math.round(t*1e4)/1e4},A=1,F=function(t){p=t||S(),a||(y=p.utils.getUnit,g=p.core.getStyleSaver,d=p.core.reverting||function(){},a=1)},x=function(t,i,r,s,n,o){var v=t._gsap,l=v.get(t,i);this.p=i,this.set=v.set(t,i),this.s=this.val=parseFloat(l),this.u=y(l)||0,this.vel=r||0,this.v=this.vel/o,s||s===0?(this.acc=s,this.a=this.acc/(o*o)):this.acc=this.a=0,this.fr=1-(n||0)},k={version:"3.15.1",name:"physicsProps",register:F,init:function(t,i,r){a||F();var s=this,n;s.styles=g&&g(t),s.target=t,s.tween=r,s.step=0,s.sps=30,s.vProps=[];for(n in i){var o=i[n],v=o.velocity,l=o.acceleration,h=o.friction;(v||l)&&(s.vProps.push(new x(t,n,v,l,h,s.sps)),s._props.push(n),g&&s.styles.save(n),h&&(s.hasFr=1))}},render:function(t,i){var r=i.vProps,s=i.tween,n=i.target,o=i.step,v=i.hasFr,l=i.sps,h=r.length,u=s._from?s._dur-s._time:s._time,e,f,P,_,w;if(s._time||!d())if(v){if(u*=l,f=(u|0)-o,f<0){for(;h--;)e=r[h],e.v=e.vel/l,e.val=e.s;h=r.length,i.step=o=0,f=u|0}for(P=u%1;h--;){for(e=r[h],_=f;_--;)e.v+=e.a,e.v*=e.fr,e.val+=e.v;e.set(n,e.p,m(e.val+e.v*P*e.fr)+e.u)}i.step+=f}else for(w=u*u*.5;h--;)e=r[h],e.set(n,e.p,m(e.s+e.vel*u+e.acc*w)+e.u);else i.styles.revert()},kill:function(t){for(var i=this.vProps,r=i.length;r--;)i[r].p===t&&i.splice(r,1)}};S()&&p.registerPlugin(k);export{k as PhysicsPropsPlugin,k as default};

@@ -1,0 +1,6 @@
+/* 영문 이름에 쓰는 가는 이탤릭. 첫 화면과 안쪽 페이지가 함께 씁니다. */
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-150i.woff2) format("woff2");font-style:italic;font-weight:200 400;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-100i.woff2) format("woff2");font-style:italic;font-weight:100;font-display:swap}
+:root{--l:"Fraunces","Grandiflora One",serif}
+[lang=en]{font-family:var(--l);font-style:italic;letter-spacing:-.035em;font-feature-settings:"lnum","pnum"}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}

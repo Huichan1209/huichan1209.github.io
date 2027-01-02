@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<title>온결, 살에 닿아 피는 향</title>
+<meta name="description" content="장미, 살구, 배꽃, 석류. 네 가지 향의 향수와 바디케어를 파는 온라인 숍 온결입니다.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:site_name" content="온결"><meta property="og:title" content="온결, 살에 닿아 피는 향"><meta property="og:description" content="장미, 살구, 배꽃, 석류. 네 가지 향의 향수와 바디케어를 파는 온라인 숍 온결입니다."><meta property="og:image" content="https://huichan1209.github.io/scent/media/og.jpg">
+<meta name="theme-color" content="#f4cfc8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandiflora+One&family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-150i.woff2" crossorigin>
+<link rel="preload" as="image" href="media/d/rose.webp" media="(min-width:700px)"><link rel="preload" as="image" href="media/m/rose.webp" media="(max-width:699px)">
+<link rel="stylesheet" href="latin.css"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23f3c4bd'/%3E%3C/svg%3E">
+<script type="importmap">{"imports":{"lenis":"../vendor/lenis/lenis.min.mjs"}}</script>
+<meta property="og:url" content="https://huichan1209.github.io/scent/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-scent="rose">
+<a class="skip" href="#shop">상품으로 바로 가기</a>
+<header class="top" id="top">
+  <a class="brand" href="#stage" aria-label="온결 처음으로">온결<i lang="en" aria-hidden="true">Ongyeol</i></a>
+  <nav aria-label="주요 메뉴"><a href="#scents">향</a><a href="collection/">컬렉션</a><a href="#shop">숍</a><a href="#finder">향 찾기</a></nav>
+  <div class="tools"><button class="pause" id="calm" type="button" aria-pressed="false" title="움직임 멈추기"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9.25"/><path class="pa" d="M8 6.6v6.8M12 6.6v6.8"/><path class="pl" d="M8.4 6.6 13.2 10l-4.8 3.4z"/></svg><span>움직임 멈추기</span></button>
+  <button class="bag" type="button" id="bagBtn" aria-haspopup="dialog">장바구니 <span id="bagN" aria-live="polite">0</span></button></div>
+</header>
+
+<main>
+<section class="stage" id="stage" aria-label="온결의 네 가지 향">
+  <div class="pin">
+    <picture class="still"><source media="(max-width:699px)" srcset="media/m/rose.webp"><img src="media/d/rose.webp" alt="물 위에 선 분홍빛 유리 향수병, 진주 같은 둥근 마개와 떠 있는 장미" fetchpriority="high"></picture>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="hero" data-panel="hero">
+      <h1><span class="sr">온결</span><i aria-hidden="true">온</i><i aria-hidden="true">결</i></h1>
+      <p class="lead">살에 닿아 피는 향</p>
+      <a class="go" href="#scents">네 가지 향 보기</a>
+    </div>
+    <div id="panels"></div>
+    <div class="film" data-panel="film">
+      <h2><span>물기가 남은</span><span>살에, 한 번</span></h2>
+      <p>샤워를 마치고 수건으로 톡톡 두드린 직후가 가장 좋습니다. 남은 물기가 마르는 동안 향이 살 위에 얇게 펴집니다.</p>
+    </div>
+  </div>
+  <span class="anchor" id="scents"></span>
+</section>
+
+<section class="matter" id="matter" aria-labelledby="matT">
+  <div class="mat-pin"><div class="track">
+    <div class="sp sp-open"><h2 id="matT">무엇으로<br>만드는지<br>보여 드려요</h2><p>네 가지 향은 모두 만질 수 있는 재료에서 출발했습니다. 꽃잎과 과육, 씨앗, 그리고 비단.</p></div>
+    <figure class="sp full s-rose"><div class="pic"><img src="media/x/rose.webp" alt="이슬이 맺힌 장미 꽃잎을 가까이에서 본 모습" loading="lazy" decoding="async" width="1600" height="1000"></div><figcaption><b>장미<i lang="en" aria-hidden="true">Rose</i></b><span>이슬이 마르기 전, <br>새벽에 딴 꽃잎</span></figcaption></figure>
+    <figure class="sp col s-silk"><div class="pic"><img src="media/x/silk.webp" alt="살구빛 비단의 주름" loading="lazy" decoding="async" width="1600" height="1000"></div><figcaption><b>머스크<i lang="en" aria-hidden="true">Musk</i></b><span>비단처럼 얇게 남는 마지막 향. 첫장미의 끝에 있습니다.</span></figcaption></figure>
+    <figure class="sp full s-aril"><div class="pic"><img src="media/x/aril.webp" alt="빛을 받아 투명하게 빛나는 석류알" loading="lazy" decoding="async" width="1600" height="1000"></div><figcaption><b>석류<i lang="en" aria-hidden="true">Pomegranate</i></b><span>깨물면 터지는 <br>새콤한 첫 향</span></figcaption></figure>
+    <figure class="sp col s-apri"><figcaption><b>살구<i lang="en" aria-hidden="true">Apricot</i></b><span>볕을 오래 받아 말랑해진 과육. 껍질째 향을 뽑습니다.</span></figcaption><div class="pic"><img src="media/x/apricot.webp" alt="물방울이 맺힌 잘 익은 살구" loading="lazy" decoding="async" width="1600" height="1000"></div></figure>
+    <figure class="sp full s-blos"><div class="pic"><img src="media/x/blossom.webp" alt="겹겹이 핀 흰 배꽃" loading="lazy" decoding="async" width="1600" height="1000"></div><figcaption><b>배꽃<i lang="en" aria-hidden="true">Blossom</i></b><span>비가 그친 뒤 <br>가장 진해지는 꽃</span></figcaption></figure>
+    <figure class="sp col s-dew"><div class="pic"><img src="media/x/dew.webp" alt="물방울이 맺힌 첫장미 향수병의 어깨와 둥근 마개" loading="lazy" decoding="async" width="1200" height="1350"></div></figure>
+    <div class="sp sp-end"><p class="big">한 병에<br>향료 18%</p><p>나머지는 곡물 알코올과 정제수입니다. 색소는 넣지 않아, 병 속의 색은 향료가 가진 그대로입니다.</p></div>
+  </div></div>
+</section>
+
+<section class="shop" id="shop" aria-labelledby="shopT">
+  <div class="shop-head"><h2 id="shopT">네 병,<br>네 가지 향</h2><p>향수를 주문하시면 같은 향의 2 ml 시향병을 함께 보냅니다. 먼저 뿌려 보시고, 본품을 뜯지 않았다면 14일 안에 돌려보내셔도 됩니다. <a href="collection/">컬렉션 전체 보기</a></p></div>
+  <div class="shelf" id="shelfA" tabindex="-1"></div>
+  <div class="shop-head two"><h2>씻고 바르는<br>시간까지</h2><p>같은 향을 겹쳐 쓰면 더 오래 남습니다. 70,000원부터 배송비가 없습니다.</p></div>
+  <div class="shelf" id="shelfB" tabindex="-1"></div>
+</section>
+
+<section class="finder" id="finder" aria-labelledby="finT">
+  <div class="fin-head"><h2 id="finT" tabindex="-1">지금, 어느 쪽에 손이 가나요</h2><p id="finStep" aria-live="polite">세 번만 고르면 됩니다</p></div>
+  <div class="fin-stage" id="finStage" role="group" aria-labelledby="finT"></div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <img src="media/x/deep.webp" alt="" loading="lazy" decoding="async" class="foot-img" width="1920" height="1200">
+  <div class="foot-in">
+    <p class="foot-line">향은 결국,<br>살결에 남습니다</p>
+    <div class="foot-meta">
+      <p><a href="collection/">컬렉션</a><br><a href="#finder">내 향 찾기</a><br><a href="bag/">장바구니</a></p>
+      <p>온결 고객센터 02-000-0000<br>평일 10시부터 17시까지</p>
+      <p>가상의 브랜드로 제작한 콘셉트 데모입니다.<br><a href="../">목록으로 돌아가기</a><br><a href="../homepage/brand-shop/">이 화면을 만든 이야기</a></p>
+    </div>
+  </div>
+</footer>
+
+<noscript><style>.stage{height:100svh!important}#gl{display:none}</style></noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

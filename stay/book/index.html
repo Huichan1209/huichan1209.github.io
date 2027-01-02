@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>예약 | 파도결</title>
+<meta name="description" content="파도결 객실과 날짜, 바다 욕실 시간과 저녁 식탁을 한 화면에서 고르고 예약하세요.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eaf0ed">
+<meta property="og:title" content="예약 | 파도결">
+<meta property="og:description" content="파도결 객실과 날짜, 바다 욕실 시간과 저녁 식탁을 한 화면에서 고르고 예약하세요.">
+<meta property="og:image" content="https://huichan1209.github.io/stay/media/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a2a2b'/%3E%3Cpath d='M4 19c4 0 5-6 12-6s8 6 12 6' fill='none' stroke='%23e8c08a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../media/h-dawn.webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" as="image" href="../media/h-dawn-m.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" href="../media/news-extralight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../media/pado-extralight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../inner.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
+<script>addEventListener('pagereveal',function(e){var v=e.viewTransition;if(v)[v.ready,v.finished,v.updateCallbackDone].forEach(function(p){p&&p.catch(function(){})})})</script>
+<script type="importmap">{"imports":{"lenis":"../../vendor/lenis/lenis.min.mjs","ogl":"../../vendor/ogl/ogl.min.js"}}</script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://huichan1209.github.io/stay/book/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="p-book">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="bar" id="bar">
+  <a class="mark" href="../" aria-label="파도결 첫 화면"><b>파도결</b><span lang="en">Padogyeol</span></a>
+  <nav aria-label="주요 메뉴">
+    <a href="../#rooms">객실</a><a href="../bath/"><span class="w">바다 욕실과 식탁</span><span class="n">욕실과 식탁</span></a><a class="w" href="../#visit">오시는 길</a><a class="go" href="../book/" data-book aria-current="page">예약</a>
+  </nav>
+</header>
+<main id="main">
+<section class="bk" id="bk" aria-labelledby="bk-t">
+  <div class="bk-pic" id="bk-pic" aria-hidden="true"><img id="bp0" src="../media/h-dawn-m.webp" alt=""><img id="bp1" alt=""><p lang="en" id="bp-en">Dawn</p></div>
+  <form class="bk-form" id="form" novalidate data-pale>
+    <h1 id="bk-t"><span lang="en">Your Stay</span><b>머무를 날을 정합니다</b></h1>
+    <fieldset class="b-rooms"><legend>방</legend>
+      <label><input type="radio" name="room" value="dawn"><span><i lang="en">Dawn</i>새벽방</span></label><label><input type="radio" name="room" value="wave"><span><i lang="en">Wave</i>물결방</span></label><label><input type="radio" name="room" value="dusk"><span><i lang="en">Dusk</i>노을방</span></label><label><input type="radio" name="room" value="suite"><span><i lang="en">Gyeol</i>결 스위트</span></label>
+    </fieldset>
+    <div class="when"><h2>날짜</h2>
+      <div class="cal">
+        <div class="cal-h"><button type="button" id="prev" aria-label="이전 달"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button><p id="month" aria-live="polite"></p><button type="button" id="next" aria-label="다음 달"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button></div>
+        <div class="dow" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <div class="days" id="days" role="group" aria-labelledby="month"></div>
+        <p class="hint" id="hint" role="status"></p>
+      </div></div>
+    <div class="guests"><h2 id="gl">인원</h2><div><button type="button" id="gm" aria-label="한 명 줄이기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><output id="gn" aria-labelledby="gl">2명</output><button type="button" id="gp" aria-label="한 명 늘리기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div></div>
+    <fieldset class="b-bath"><legend>바다 욕실</legend><p class="fine">하루 한 번, 50분. 무료입니다.</p><div><label><input type="radio" name="bath" value="" checked><span>나중에</span></label><label><input type="radio" name="bath" value="06:30"><span lang="en">06:30</span></label><label><input type="radio" name="bath" value="08:00"><span lang="en">08:00</span></label><label><input type="radio" name="bath" value="10:00"><span lang="en">10:00</span></label><label><input type="radio" name="bath" value="16:00"><span lang="en">16:00</span></label><label><input type="radio" name="bath" value="17:30"><span lang="en">17:30</span></label><label><input type="radio" name="bath" value="19:00"><span lang="en">19:00</span></label><label><input type="radio" name="bath" value="20:30"><span lang="en">20:30</span></label><label><input type="radio" name="bath" value="22:00"><span lang="en">22:00</span></label></div></fieldset>
+    <div class="guests"><h2 id="dl">저녁 식탁</h2><p class="fine">첫날 저녁 6시, 한 분 75,000원</p><div><button type="button" id="dm" aria-label="저녁 한 명 줄이기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button><output id="dn" aria-labelledby="dl">안 함</output><button type="button" id="dp" aria-label="저녁 한 명 늘리기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button></div></div>
+    <div class="who"><h2>예약하시는 분</h2>
+      <label>이름<input id="nm" name="nm" autocomplete="name" maxlength="20" aria-describedby="err"></label>
+      <label>연락처<input id="ph" name="ph" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" maxlength="13" aria-describedby="err"></label>
+      <label class="wide">못 드시는 음식이나 부탁<input id="nt" name="nt" maxlength="60" placeholder="없으면 비워 두세요"></label>
+    </div>
+    <div class="bill"><dl id="lines"></dl><p class="total"><span>합계</span><strong id="total">0원</strong></p><p class="err" id="err" role="alert"></p><button class="submit" id="submit" type="submit">날짜를 골라 주세요</button><p class="fine">조식이 포함된 가격입니다. 7일 전까지 전액, 3일 전까지 절반을 돌려드립니다.</p></div>
+  </form>
+  <div class="arc" id="arc" aria-label="고르신 일정"><div class="sky" id="sky"></div><ol id="marks"></ol></div>
+</section>
+<section class="done" id="done" hidden tabindex="-1"><img id="done-pic" alt=""><div><h2><span lang="en">See you by the sea</span><b>파도 소리 들으러 오세요</b></h2><p id="done-t"></p><p class="fine">데모 화면이라 실제로 접수되거나 전송된 내용은 없습니다.</p><button type="button" id="again">다시 고르기</button><a href="../">첫 화면으로</a></div></section>
+</main>
+<footer class="foot">
+  <dl>
+    <div><dt>오시는 길</dt><dd>곶머리길 끝, 하얀 등대 옆<br>주차 아홉 대, 역에서 20분 마중</dd></div>
+    <div><dt>머무는 시간</dt><dd>입실 오후 3시, 퇴실 오전 11시<br>조식 7시 30분부터 10시까지</dd></div>
+    <div><dt>문의</dt><dd><a href="tel:02-000-0000">02-000-0000</a><br>오전 9시부터 밤 9시까지</dd></div>
+  </dl>
+  <div class="fine"><p>가상의 브랜드로 제작한 콘셉트 데모입니다.</p><p><a href="../../homepage/pension/">이 화면을 만든 이야기</a><a href="../../">포트폴리오로 돌아가기</a></p></div>
+</footer>
+<button class="still" id="still" type="button" aria-pressed="false">움직임 멈추기</button>
+<script type="module">import{book}from'../stay.js';book();</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{DataTextureLoader as a,LinearFilter as o,LinearMipmapLinearFilter as d}from"three";import t from"../libs/utif.module.js";class n extends a{constructor(e){super(e)}parse(e){const r=t.decode(e);t.decodeImage(e,r[0]);const i=t.toRGBA8(r[0]);return{width:r[0].width,height:r[0].height,data:i,flipY:!0,magFilter:o,minFilter:d}}}export{n as TIFFLoader};

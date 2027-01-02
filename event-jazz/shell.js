@@ -1,0 +1,15 @@
+// 머리, 꼬리, 움직임 멈추기, 부드러운 휠. 모든 페이지가 함께 씁니다.
+import { calm } from './river.js'; import { plan } from './plan.js';
+const D = document, R = D.documentElement; export const $ = (s, e = D) => e.querySelector(s), $$ = (s, e = D) => [...e.querySelectorAll(s)];
+export const live = D.createElement('p'); live.className = 'sr'; live.setAttribute('role', 'status'); D.body.append(live); export const say = t => { live.textContent = ''; setTimeout(() => live.textContent = t, 40); };
+const bs = $$('.calm-b,.calm-m'), paint = () => { bs.forEach(b => { b.textContent = calm.on ? '다시 움직이기' : '움직임 멈추기'; b.setAttribute('aria-pressed', calm.on); }); R.classList.toggle('calm', calm.on); }; bs.forEach(b => b.addEventListener('click', () => { calm.set(!calm.on); paint(); })); paint();
+const top = $('.top'), m = $('.menu-b'), open = v => { top.classList.toggle('open', v); m.setAttribute('aria-expanded', v); m.textContent = v ? '닫기' : '메뉴'; R.style.overflow = v ? 'hidden' : ''; lenis?.[v ? 'stop' : 'start'](); };
+m.addEventListener('click', () => open(!top.classList.contains('open'))); $('.top nav').addEventListener('click', e => e.target.closest('a') && open(false)); addEventListener('keydown', e => { if (e.key === 'Escape' && top.classList.contains('open')) { open(false); m.focus(); } });
+let ly = scrollY; addEventListener('scroll', () => { const y = scrollY, d = y - ly; if (Math.abs(d) < 6) return; ly = y; top.classList.toggle('over', y > 90); const st = $('[data-pin]'), r = st?.getBoundingClientRect(), pinned = r && r.top <= 0 && r.bottom > innerHeight * 1.02; if (pinned) top.classList.remove('over'); top.classList.toggle('away', d > 0 && y > innerHeight * .4 && !pinned && !top.classList.contains('open') && !top.contains(D.activeElement?.matches?.(':focus-visible') ? D.activeElement : null)); }, { passive: true }); top.addEventListener('focusin', () => top.classList.remove('away'));
+const cnt = $('.top .n'), nn = () => { const n = plan.pick.length; cnt.textContent = n || ''; cnt.setAttribute('aria-label', n ? `고른 무대 ${n}개` : ''); }; plan.on(nn); nn();
+// 밝은 구역 위에서는 글자를 짙게
+const light = $$('[data-light]'); if (light.length) { const f = () => top.classList.toggle('dark', !top.classList.contains('open') && light.some(s => { const r = s.getBoundingClientRect(); return r.top < 44 && r.bottom > 44; })); addEventListener('scroll', f, { passive: true }); addEventListener('resize', f); f(); }
+export let lenis = null; if (matchMedia('(hover:hover) and (pointer:fine)').matches && !calm.on) import('../vendor/lenis/lenis.min.mjs').then(({ default: L }) => { lenis = new L({ lerp: .115, anchors: true }); const f = t => { lenis.raf(t); requestAnimationFrame(f); }; requestAnimationFrame(f); }).catch(() => {});
+export const go = (y, el) => lenis ? lenis.scrollTo(el || y, { duration: 1.3 }) : (el ? el.scrollIntoView({ behavior: calm.on ? 'auto' : 'smooth' }) : scrollTo({ top: y, behavior: calm.on ? 'auto' : 'smooth' }));
+export const wide = () => innerWidth / innerHeight > .8;
+export { calm, plan };

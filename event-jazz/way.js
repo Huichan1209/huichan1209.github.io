@@ -1,0 +1,19 @@
+// 강변 지도와 셔틀: 두 곳을 누르면 가장 빠른 길을 밝히고, 도착할 시각으로 탈 차를 찾습니다.
+import { $, $$, calm, wide, go } from './shell.js'; import { River } from './river.js'; import { SC } from './scenes.js'; import { hm } from './data.js';
+const host = $('#hero'), C = wide() ? SC.stay : SC['stay-m'];
+const start = async () => { const r = new River(host, C); r.lv[0] = r.to[0] = C.l0; r.lv[1] = r.to[1] = C.l1; r.tick = () => { r.to[0] = C.l0 * (1 + .04 * Math.sin(r.t * 1.3)); r.to[1] = C.l1 * (1 + .05 * Math.sin(r.t * 2.1)); }; try { if (!await r.init()) return; } catch { return; } r.touch(host.parentElement); };
+if (document.readyState === 'complete') setTimeout(start, 60); else addEventListener('load', () => setTimeout(start, 60), { once: true });
+const EDGE = [['station', 'food', 4], ['food', 'water', 3], ['water', 'willow', 8], ['willow', 'park', 5], ['water', 'hut', 9], ['hut', 'tent', 6], ['willow', 'tent', 7]], VIA = { 'hut-water': '줄배를 타고 강을 건넙니다', 'tent-willow': '나무다리를 건넙니다' };
+const B = $$('.mw button'), pos = {}, name = {}; B.forEach(b => { const x = parseFloat(b.style.getPropertyValue('--x')), y = parseFloat(b.style.getPropertyValue('--y')); b.style.setProperty('--xn', x / 100); pos[b.dataset.p] = [x * 20, y * 12.5]; name[b.dataset.p] = b.textContent; });
+function route(a, z) { const D = { [a]: 0 }, F = {}, Q = new Set(Object.keys(pos)); while (Q.size) { let u; for (const q of Q) if (D[q] !== undefined && (u === undefined || D[q] < D[u])) u = q; if (u === undefined || u === z) break; Q.delete(u); for (const [p, q, m] of EDGE) { const v = p === u ? q : q === u ? p : null; if (v && Q.has(v) && (D[v] ?? 1e9) > D[u] + m) { D[v] = D[u] + m; F[v] = u; } } } const P = [z]; while (P[0] !== a) P.unshift(F[P[0]]); return { min: D[z], P }; }
+const BOW = { 'food-water': [700, 868], 'food-station': [306, 884], 'water-willow': [1190, 625] };
+const path = $('.mw path'), sel = ['station', 'water'];
+const eul = w => w + ((w.charCodeAt(w.length - 1) - 0xAC00) % 28 ? '을' : '를');
+function show() {
+  B.forEach(b => b.setAttribute('aria-pressed', sel.includes(b.dataset.p))); if (sel.length < 2) { $('.ga').textContent = `${name[sel[0]]}에서 어디로 갈까요?`; path.classList.remove('go'); return; }
+  const r = route(...sel), pts = r.P.map(p => pos[p]); let d = `M${pts[0]}`; for (let i = 1; i < pts.length; i++) { const [a, b] = [pts[i - 1], pts[i]], k = (i % 2 ? -1 : 1) * .10, c = BOW[[r.P[i - 1], r.P[i]].sort().join('-')] || [(a[0] + b[0]) / 2 + (b[1] - a[1]) * k, (a[1] + b[1]) / 2 - (b[0] - a[0]) * k]; d += ` Q${c} ${b}`; } path.classList.remove('go'); path.setAttribute('d', d); path.getBoundingClientRect(); path.classList.add('go');
+  const mw = $('.mw'); if (mw.scrollWidth > mw.clientWidth + 2) mw.scrollTo({ left: pts.reduce((a, q) => a + q[0], 0) / pts.length / 2000 * mw.scrollWidth - mw.clientWidth / 2, behavior: calm.on ? 'auto' : 'smooth' });
+  const via = r.P.slice(1).map((p, i) => VIA[[p, r.P[i]].sort().join('-')]).filter(Boolean), mid = r.P.slice(1, -1).map(p => name[p]); $('.ga').textContent = `${name[sel[0]]}에서 ${name[sel[1]]}까지 걸어서 ${r.min}분.${mid.length ? ` ${eul(mid.join(', '))} 지납니다.` : ''}${via.length ? ` ${via[0]}.` : ''}`;
+}
+B.forEach(b => b.addEventListener('click', () => { const p = b.dataset.p; if (sel.length === 2) sel.splice(0, 2, p); else if (sel[0] !== p) sel.push(p); show(); })); show();
+const inp = $('#arr'), bus = () => { const v = +inp.value; $('.arr').textContent = hm(v); inp.setAttribute('aria-valuetext', hm(v)); let dep = 17 * 60 + 10 + Math.floor((v - 12 - 1030) / 20) * 20; dep = Math.min(dep, 22 * 60 + 10); const walk = dep + 19, f = 19 * 60 + 55 - walk; $('.bt2').textContent = `여울역에서 ${hm(dep)} 셔틀을 타세요. ${hm(dep + 12)}에 내려 7분 걸으면 물가 무대입니다. ${f > 0 ? `첫 곡까지 ${f >= 60 ? `${Math.floor(f / 60)}시간${f % 60 ? ` ${f % 60}분` : ''}` : f + '분'} 남습니다.` : f === 0 ? '도착하면 바로 첫 곡입니다.' : '첫 곡은 이미 시작했습니다.'}`; }; inp.addEventListener('input', bus); bus();
